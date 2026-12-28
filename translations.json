@@ -1,5 +1,6 @@
 {
     "afternoon": {
+        "ca": "tarda",
         "cs-CZ": "odpoledne",
         "de": "Nachmittag",
         "en": "afternoon",
@@ -20,6 +21,7 @@
         "ja-JP": "こんにちは"
     },
     "date_fmt": {
+        "ca": "j F Y",
         "cs-CZ": "F j, Y",
         "de": "j. F Y",
         "en": "F j, Y",
@@ -43,6 +45,7 @@
         "ja-JP": "Y年n月j日"
     },
     "elsewhere": {
+        "ca": "Troba {newsletter} en altres llocs:",
         "cs-CZ": "Najdi {newsletter} jinde:",
         "de": "Finden Sie {newsletter} anderswo:",
         "en": "Find {newsletter} elsewhere:",
@@ -63,6 +66,7 @@
         "ja-JP": "{newsletter} のその他のリンク："
     },
     "email.footer.actions": {
+        "ca": "Pots <a href=\"{{ subscribe_url }}\">subscriure-t'hi</a>, <a href=\"{{ unsubscribe_url }}\">donar-te de baixa</a> o <a href=\"{{ email_url }}\">veure aquest correu en línia</a>.",
         "cs-CZ": "Můžeš <a href=\"{{ subscribe_url }}\">začít odebírat</a>, <a href=\"{{ unsubscribe_url }}\">odebírání zrušit</a>, nebo <a href=\"{{ email_url }}\">zobrazit tento e-mail v prohlížeči</a>.",
         "de": "Sie können <a href=\"{{ subscribe_url }}\">abonnieren</a>, <a href=\"{{ unsubscribe_url }}\">abbestellen</a> oder <a href=\"{{ email_url }}\">diese E-Mail online ansehen</a>.",
         "en": "You can <a href=\"{{ subscribe_url }}\">subscribe</a>, <a href=\"{{ unsubscribe_url }}\">unsubscribe</a>, or <a href=\"{{ email_url }}\">view this email online</a>.",
@@ -83,6 +87,7 @@
         "ja-JP": "<a href=\"{{ subscribe_url }}\">購読</a>、<a href=\"{{ unsubscribe_url }}\">配信停止</a>、または<a href=\"{{ email_url }}\">ブラウザでこのメールを表示する</a>ことができます。"
     },
     "email.footer.actions_autonomy": {
+        "ca": "Pots <a href=\"{{ subscribe_url }}\">subscriure-t'hi</a>, <a href=\"{{ unsubscribe_url }}\">donar-te de baixa</a>, <a href=\"{{ manage_subscription_url }}\">gestionar la subscripció</a> o <a href=\"{{ email_url }}\">veure aquest correu en línia</a>.",
         "cs-CZ": "Můžeš <a href=\"{{ subscribe_url }}\">začít odebírat</a>, <a href=\"{{ unsubscribe_url }}\">odebírání zrušit</a>, <a href=\"{{ manage_subscription_url }}\">předplatné spravovat</a> nebo <a href=\"{{ email_url }}\">zobrazit tento e-mail v prohlížeči</a>.",
         "de": "Sie können <a href=\"{{ subscribe_url }}\">abonnieren</a>, <a href=\"{{ unsubscribe_url }}\">abbestellen</a>, <a href=\"{{ manage_subscription_url }}\">Ihr Abonnement verwalten</a> oder <a href=\"{{ email_url }}\">diese E-Mail online ansehen</a>.",
         "en": "You can <a href=\"{{ subscribe_url }}\">subscribe</a>, <a href=\"{{ unsubscribe_url }}\">unsubscribe</a>, <a href=\"{{ manage_subscription_url }}\">manage your subscription</a>, or <a href=\"{{ email_url }}\">view this email online</a>.",
@@ -103,6 +108,7 @@
         "ja-JP": "<a href=\"{{ subscribe_url }}\">購読</a>、<a href=\"{{ unsubscribe_url }}\">配信停止</a>、<a href=\"{{ manage_subscription_url }}\">登録内容の変更</a>、または<a href=\"{{ email_url }}\">ブラウザでこのメールを表示する</a>ことができます。"
     },
     "email.footer.actions_no_archives": {
+        "ca": "Pots <a href=\"{{ subscribe_url }}\">subscriure-t'hi</a> o <a href=\"{{ unsubscribe_url }}\">donar-te de baixa</a>.",
         "cs-CZ": "Můžeš <a href=\"{{ subscribe_url }}\">začít odebírat</a>, nebo naopak <a href=\"{{ unsubscribe_url }}\">odebírání zrušit</a>.",
         "de": "Sie können <a href=\"{{ subscribe_url }}\">abonnieren</a> oder <a href=\"{{ unsubscribe_url }}\">abbestellen</a>.",
         "en": "You can <a href=\"{{ subscribe_url }}\">subscribe</a> or <a href=\"{{ unsubscribe_url }}\">unsubscribe</a>.",
@@ -123,6 +129,7 @@
         "ja-JP": "<a href=\"{{ subscribe_url }}\">購読</a>、または<a href=\"{{ unsubscribe_url }}\">配信停止</a>することができます。"
     },
     "email.footer.actions_private": {
+        "ca": "Pots <a href=\"{{ unsubscribe_url }}\">donar-te de baixa</a>.",
         "cs-CZ": "Můžeš <a href=\"{{ unsubscribe_url }}\">zrušit odebírání</a>.",
         "de": "Sie können sich <a href=\"{{ unsubscribe_url }}\">abmelden</a>.",
         "en": "You can <a href=\"{{ unsubscribe_url }}\">unsubscribe</a>.",
@@ -143,6 +150,7 @@
         "ja-JP": "<a href=\"{{ unsubscribe_url }}\">配信停止</a>することができます。"
     },
     "email.footer.colophon": {
+        "ca": "Aquest ha estat el número {{ email.secondary_id }} de {{ newsletter.name }}.",
         "cs-CZ": "Toto je {{ email.secondary_id }}. vydání newsletteru {{ newsletter.name }}.",
         "de": "Dies war Ausgabe #{{ email.secondary_id }} von {{ newsletter.name }}.",
         "en": "This was issue #{{ email.secondary_id }} of {{ newsletter.name }}.",
@@ -163,6 +171,7 @@
         "ja-JP": "{{ newsletter.name }} 第 {{ email.secondary_id }} 号をお届けしました。"
     },
     "email.footer.colophon_draft": {
+        "ca": "Això ha estat un esborrany d'un número de {{ newsletter.name }}.",
         "cs-CZ": "Toto je pracovní verze vydání {{ newsletter.name }}.",
         "de": "Dies war eine Entwurfsausgabe von {{ newsletter.name }}.",
         "en": "This was a draft issue of {{ newsletter.name }}.",
@@ -183,6 +192,7 @@
         "ja-JP": "これは {{ newsletter.name }} の下書きです。"
     },
     "email.footer.colophon_no_issue_number": {
+        "ca": "Aquest ha estat un número de {{ newsletter.name }}.",
         "cs-CZ": "Toto je vydání {{ newsletter.name }}.",
         "de": "Dies war eine Ausgabe von {{ newsletter.name }}.",
         "en": "This was an issue of {{ newsletter.name }}.",
@@ -203,6 +213,7 @@
         "ja-JP": "{{ newsletter.name }} をお届けしました。"
     },
     "email.footer.credit": {
+        "ca": "Enviat amb <a href=\"https://buttondown.com/refer/{{ newsletter.username }}{{ powered_by_utm }}\">Buttondown</a>, la manera més fàcil de crear un butlletí i fer-lo créixer.",
         "cs-CZ": "Tento e-mail ti přinesl <a href=\"https://buttondown.com/refer/{{ newsletter.username }}{{ powered_by_utm }}\">Buttondown</a>. Nejjednodušší způsob, jak začít a rozvíjet svůj newsletter.",
         "de": "Diese E-Mail wurde Ihnen präsentiert von <a href=\"https://buttondown.com/refer/{{ newsletter.username }}{{ powered_by_utm }}\">Buttondown</a>, dem einfachsten Weg, Ihren Newsletter zu starten und zu erweitern.",
         "en": "Powered by <a href=\"https://buttondown.com/refer/{{ newsletter.username }}{{ powered_by_utm }}\">Buttondown</a>, the easiest way to start and grow your newsletter.",
@@ -223,6 +234,7 @@
         "ja-JP": "メルマガの作成と成長をサポートする最も簡単なプラットフォーム <a href=\"https://buttondown.com/refer/{{ newsletter.username }}{{ powered_by_utm }}\">Buttondown</a> が提供しています。"
     },
     "email.footer.or_subscribe_below": {
+        "ca": "o subscriu-t'hi aquí sota",
         "cs-CZ": "nebo se přihlaste níže",
         "de": "oder abonnieren Sie unten",
         "en": "or subscribe below",
@@ -243,6 +255,7 @@
         "ja-JP": "または以下から購読いただけます："
     },
     "email.footer.powered_by": {
+        "ca": "Enviat amb <a href=\"https://buttondown.com/refer/{{ newsletter.username }}{{ powered_by_utm }}\">Buttondown</a>, la millor manera de crear un butlletí i fer-lo créixer.",
         "cs-CZ": "S použitím <a href=\"https://buttondown.com/refer/{{ newsletter.username }}{{ powered_by_utm }}\">Buttondown</a>, nejlepšího způsobu, jak vytvořit a rozvíjet svůj newsletter.",
         "de": "Bereitgestellt von <a href=\"https://buttondown.com/refer/{{ newsletter.username }}{{ powered_by_utm }}\">Buttondown</a>, der besten Möglichkeit, Ihren Newsletter aufzubauen und zu erweitern.",
         "en": "Powered by <a href=\"https://buttondown.com/refer/{{ newsletter.username }}{{ powered_by_utm }}\">Buttondown</a>, the best way to build and grow your newsletter.",
@@ -263,6 +276,7 @@
         "ja-JP": "メルマガの作成と成長をサポートする最適な方法です。 <a href=\"https://buttondown.com/refer/{{ newsletter.username }}{{ powered_by_utm }}\">Buttondown</a> が提供しています。"
     },
     "email.modern.comment_cta": {
+        "ca": "Deixa un comentari al web",
         "cs-CZ": "Přidej komentář na webu",
         "de": "Hinterlassen Sie einen Kommentar im Internet",
         "en": "Leave a comment on the web",
@@ -283,6 +297,7 @@
         "ja-JP": "コメントを投稿する"
     },
     "email.modern.gifted_premium": {
+        "ca": "Aquest és un número premium. L'has rebut perquè l'autor t'ha regalat una subscripció premium.",
         "cs-CZ": "Toto je premiové vydání. Prišlo ti, protože ti autor podaroval předplatné.",
         "de": "Dies ist eine Premium-Ausgabe, die Sie erhalten haben, weil der Autor Ihnen ein kostenloses Premium-Abonnement gegeben hat.",
         "en": "This is a premium issue, which you received because the author has given you a free premium subscription.",
@@ -303,6 +318,7 @@
         "ja-JP": "このメールはプレミアム限定配信です。配信者から無料のプレミアム購読がプレゼントされたため、特別にお届けしています。"
     },
     "email.modern.gifted_premium_paid": {
+        "ca": "Aquest és un número premium de {{ newsletter.name }}, que has rebut gràcies a la teva subscripció de pagament. Gràcies pel teu suport: si vols, pots <a href=\"{{ manage_subscription_url }}\">gestionar la subscripció</a> o <a href=\"{{ email_url }}\">veure aquest correu en línia</a>.",
         "cs-CZ": "Toto je premiové vydání {{ newsletter.name }}, které ti přišlo v rámci předplatného. Děkujeme za podporu: můžeš si <a href=\"{{ manage_subscription_url }}\">spravovat předplatné</a> nebo <a href=\"{{ email_url }}\">zobrazit tento e-mail online</a>.",
         "de": "Dies ist eine Premium-Ausgabe von {{ newsletter.name }}, die Sie über Ihr kostenpflichtiges Abonnement erhalten haben. Danke für Ihre Unterstützung: Sie können <a href=\"{{ manage_subscription_url }}\">Ihr Abonnement verwalten</a> oder <a href=\"{{ email_url }}\">diese E-Mail online ansehen</a>.",
         "en": "This is a premium issue of {{ newsletter.name }}, which you received through your paid subscription. Thanks for supporting great writing: if you'd like, you can <a href=\"{{ manage_subscription_url }}\">manage your subscription</a> or <a href=\"{{ email_url }}\">view this email online</a>.",
@@ -323,6 +339,7 @@
         "ja-JP": "このメールは、有料購読で皆様にお届けしている {{ newsletter.name }} のプレミアム限定配信です。ご支援ありがとうございます。必要に応じて、<a href=\"{{ manage_subscription_url }}\">登録内容の変更</a>や、<a href=\"{{ email_url }}\">ブラウザでこのメールを表示する</a>ことができます。"
     },
     "email.modern.premium_paid_free_issue": {
+        "ca": "Gràcies per donar suport a {{ newsletter.name }}: pots <a href=\"{{ manage_subscription_url }}\">gestionar la subscripció</a> o <a href=\"{{ email_url }}\">veure aquest correu en línia</a>.",
         "cs-CZ": "Díky za podporu {{ newsletter.name }}: můžeš si <a href=\"{{ manage_subscription_url }}\">spravovat předplatné</a> nebo <a href=\"{{ email_url }}\">zobrazit tento e-mail online</a>.",
         "de": "Danke für Ihre Unterstützung von {{ newsletter.name }}: Sie können <a href=\"{{ manage_subscription_url }}\">Ihr Abonnement verwalten</a> oder <a href=\"{{ email_url }}\">diese E-Mail online ansehen</a>.",
         "en": "Thanks for supporting {{ newsletter.name }}: you can <a href=\"{{ manage_subscription_url }}\">manage your subscription</a> or <a href=\"{{ email_url }}\">view this email online</a>.",
@@ -343,6 +360,7 @@
         "ja-JP": "{{ newsletter.name }} をご支援ありがとうございます。必要に応じて、<a href=\"{{ manage_subscription_url }}\">登録内容の変更</a>や、<a href=\"{{ email_url }}\">ブラウザでこのメールを表示する</a>ことができます。"
     },
     "email.modern.gifted_premium_trial": {
+        "ca": "Aquest és un número premium, que has rebut durant la prova gratuïta d'una subscripció de pagament. En vols més? <a href=\"{{ premium_subscribe_url }}\">Fes-te una subscripció premium</a>.",
         "cs-CZ": "Toto je premiové vydání. Přišlo ti v rámci zkušební doby předplatného. Chceš další? <a href=\"{{ premium_subscribe_url }}\">Předplať si premium</a>.",
         "de": "Dies ist eine Premium-Ausgabe, die Sie während Ihrer kostenlosen Testphase eines kostenpflichtigen Abonnements erhalten haben. Möchten Sie mehr? <a href=\"{{ premium_subscribe_url }}\">Melden Sie sich für ein Premium-Abonnement an</a>.",
         "en": "This is a premium issue, which you received during your free trial of a paid subscription. Want more? <a href=\"{{ premium_subscribe_url }}\">Sign up for a premium subscription</a>.",
@@ -363,6 +381,7 @@
         "ja-JP": "このメールは、有料購読の無料トライアル期間中にお届けしているプレミアム限定配信です。さらに記事を読むには、ぜひ<a href=\"{{ premium_subscribe_url }}\">プレミアム購読（有料）にご登録</a>ください。"
     },
     "email.modern.powered_by": {
+        "ca": "Enviat amb Buttondown",
         "cs-CZ": "Tento e-mail ti přinesl Buttondown.",
         "de": "Gesendet mit Buttondown",
         "en": "Powered by Buttondown",
@@ -383,6 +402,7 @@
         "ja-JP": "提供：Buttondown"
     },
     "email.modern.preamble": {
+        "ca": "T'han reenviat aquest correu? <a href=\"{{ subscribe_url }}\" target=\"_blank\">Subscriu-te al butlletí</a>.",
         "cs-CZ": "Přeposlal ti tohle někdo? <a href=\"{{ subscribe_url }}\" target=\"_blank\">Přihlas se k odebíraní newsletteru</a>.",
         "de": "Wurde Ihnen diese E-Mail weitergeleitet? <a href=\"{{ subscribe_url }}\" target=\"_blank\">Newsletter abonnieren</a>.",
         "en": "Did someone forward you this? <a href=\"{{ subscribe_url }}\" target=\"_blank\">Subscribe to this newsletter</a>.",
@@ -403,6 +423,7 @@
         "ja-JP": "このメールは転送されて届きましたか？ぜひ<a href=\"{{ subscribe_url }}\" target=\"_blank\">このメルマガを購読してください。</a>"
     },
     "email.modern.related_emails_title": {
+        "ca": "Llegeix-ne més:",
         "cs-CZ": "Další čtení:",
         "de": "Weiterlesen:",
         "en": "Read more:",
@@ -423,6 +444,7 @@
         "ja-JP": "続きを読む："
     },
     "email.modern.unsubscribe": {
+        "ca": "<a href=\"{{ unsubscribe_url }}\" target=\"_blank\">Dona't de baixa</a> d'aquest butlletí.",
         "cs-CZ": "<a href=\"{{ unsubscribe_url }}\" target=\"_blank\">Zrušit odebírání</a> tohoto newsletteru.",
         "de": "<a href=\"{{ unsubscribe_url }}\" target=\"_blank\">Von diesem Newsletter abmelden</a>.",
         "en": "<a href=\"{{ unsubscribe_url }}\" target=\"_blank\">Unsubscribe</a> from this newsletter.",
@@ -443,6 +465,7 @@
         "ja-JP": "このメルマガの<a href=\"{{ unsubscribe_url }}\" target=\"_blank\">配信を停止する</a>"
     },
     "email.modern.unsubscribe_autonomy": {
+        "ca": "Pots <a href=\"{{ unsubscribe_url }}\" target=\"_blank\">donar-te de baixa</a> o <a href=\"{{ manage_subscription_url }}\" target=\"_blank\">gestionar la subscripció</a>.",
         "cs-CZ": "Svoje odebírání můžeš <a href=\"{{ unsubscribe_url }}\" target=\"_blank\">zrušit</a>, nebo si ho <a href=\"{{ manage_subscription_url }}\" target=\"_blank\">nastavit</a>.",
         "de": "Sie können <a href=\"{{ unsubscribe_url }}\" target=\"_blank\">sich abmelden</a> oder <a href=\"{{ manage_subscription_url }}\" target=\"_blank\">Ihr Abonnement verwalten</a>.",
         "en": "You can <a href=\"{{ unsubscribe_url }}\" target=\"_blank\">unsubscribe</a> or <a href=\"{{ manage_subscription_url }}\" target=\"_blank\">manage your subscription</a>.",
@@ -463,6 +486,7 @@
         "ja-JP": "<a href=\"{{ unsubscribe_url }}\" target=\"_blank\">配信停止</a>、または<a href=\"{{ manage_subscription_url }}\" target=\"_blank\">登録内容の変更</a>をすることができます。"
     },
     "email.modern.upsell": {
+        "ca": "Vols donar suport a aquest butlletí? <a href=\"{{ premium_subscribe_url }}\">Fes-te una subscripció premium</a>.",
         "cs-CZ": "Chceš podpořit tento newsletter? <a href=\"{{ premium_subscribe_url }}\">Předplať si premium</a>.",
         "de": "Möchten Sie diesen Newsletter unterstützen? <a href=\"{{ premium_subscribe_url }}\">Melden Sie sich für ein Premium-Abonnement an.</a>.",
         "en": "Interested in supporting this newsletter? <a href=\"{{ premium_subscribe_url }}\">Sign up for a premium subscription</a>.",
@@ -483,6 +507,7 @@
         "ja-JP": "このメルマガをご支援いただける場合は、ぜひ<a href=\"{{ premium_subscribe_url }}\">プレミアム購読へお申し込み</a>ください。"
     },
     "email.premium.action.free_subscribe": {
+        "ca": "O fes-te una subscripció gratuïta",
         "cs-CZ": "Nebo se přihlas k odběru zdarma",
         "de": "Oder abonnieren Sie kostenlos",
         "en": "Or sign up for a free subscription",
@@ -503,6 +528,7 @@
         "ja-JP": "または無料購読に申し込む"
     },
     "email.premium.action.subscribe_for_price": {
+        "ca": "Subscriu-t'hi per {{ price }}",
         "cs-CZ": "Odebírej za {{ price }}",
         "de": "Für {{ price }} abonnieren",
         "en": "Subscribe for {{ price }}",
@@ -523,6 +549,7 @@
         "ja-JP": "{{ price }}で購読する"
     },
     "email.premium.action.upsell": {
+        "ca": "Fes-te una subscripció premium",
         "cs-CZ": "Předplať si premium",
         "de": "Ein Premium-Abo abschließen",
         "en": "Sign up for a premium subscription",
@@ -543,6 +570,7 @@
         "ja-JP": "プレミアム購読に申し込む"
     },
     "email.premium.cta.read_full_issue": {
+        "ca": "Vols llegir el número sencer?",
         "cs-CZ": "Chceš si přečíst celé vydání?",
         "de": "Möchten Sie die vollständige Ausgabe lesen?",
         "en": "Want to read the full issue?",
@@ -563,6 +591,7 @@
         "ja-JP": "記事の続きを読みますか？"
     },
     "email.subscriber.cta.read_full_issue": {
+        "ca": "Vols llegir el número sencer? Subscriu-t'hi gratis.",
         "cs-CZ": "Chceš si přečíst celé vydání? Přihlas se k odběru zdarma.",
         "de": "Möchten Sie die vollständige Ausgabe lesen? Abonnieren Sie kostenlos.",
         "en": "Want to read the full issue? Subscribe for free.",
@@ -583,6 +612,7 @@
         "ja-JP": "本編をすべてお読みになりたいですか？ 無料で購読いただけます。"
     },
     "email.premium.message.can_upgrade": {
+        "ca": "També pots <a href=\"{{ url }}\">passar a premium</a> en qualsevol moment.",
         "cs-CZ": "Kdykoliv si také můžeš <a href=\"{{ url }}\">předplatit premium</a>.",
         "de": "Sie können auch jederzeit <a href=\"{{ url }}\">auf Premium upgraden</a>.",
         "en": "You can also <a href=\"{{ url }}\">upgrade to premium</a> at any time.",
@@ -603,6 +633,7 @@
         "ja-JP": "いつでも<a href=\"{{ url }}\">プレミアムへアップグレード</a>できます。"
     },
     "email.premium.message.gifted_issue": {
+        "ca": "Aquest és un número premium de {{ newsletter.name }}. L'has rebut perquè l'autor t'ha regalat una subscripció premium.",
         "cs-CZ": "Toto je premiové vydání {{ newsletter.name }}. Prišlo ti, protože ti autor podaroval předplatné.",
         "de": "Dies ist eine Premium-Ausgabe von {{ newsletter.name }}, die Sie erhalten haben, weil der Autor Ihnen ein kostenloses Premium-Abonnement geschenkt hat.",
         "en": "This is a premium issue of {{ newsletter.name }}, which you received because the author has given you a free premium subscription.",
@@ -623,6 +654,7 @@
         "ja-JP": "このメールは、{{ newsletter.name }} のプレミアム限定配信です。配信者から無料のプレミアム購読をプレゼントされたため、特別にお届けしています。"
     },
     "email.premium.message.interested_in_reading_full": {
+        "ca": "Vols llegir el correu sencer de {{ newsletter.name }}?",
         "cs-CZ": "Chceš si přečíst celý e-mail od {{ newsletter.name }}?",
         "de": "Interessiert an der vollständigen E-Mail von {{ newsletter.name }}?",
         "en": "Interested in reading the full email from {{ newsletter.name }}?",
@@ -643,6 +675,7 @@
         "ja-JP": "{{ newsletter.name }} の配信記事をすべてご覧になりたいですか？"
     },
     "email.premium.message.trial_issue": {
+        "ca": "Aquest és un número premium de {{ newsletter.name }}, que has rebut durant la prova gratuïta d'una subscripció de pagament.",
         "cs-CZ": "Toto je premiové vydání {{ newsletter.name }}. Přišlo ti v rámci zkušební doby předplatného.",
         "de": "Dies ist eine Premium-Ausgabe von {{ newsletter.name }}, die Sie während Ihrer kostenlosen Testphase eines bezahlten Abonnements erhalten haben.",
         "en": "This is a premium issue of {{ newsletter.name }}, which you received during your free trial of a paid subscription.",
@@ -663,6 +696,7 @@
         "ja-JP": "このメールは、有料購読の無料トライアル中にお届けしている {{ newsletter.name }} のプレミアム限定配信です。"
     },
     "email.premium.message.want_more": {
+        "ca": "En vols més?",
         "cs-CZ": "Chceš víc?",
         "de": "Möchten Sie mehr?",
         "en": "Want more?",
@@ -683,6 +717,7 @@
         "ja-JP": "もっと読みたいですか？"
     },
     "email.rss.suggestion_link": {
+        "ca": "subscriure-t'hi per RSS",
         "cs-CZ": "odebírat přes RSS",
         "de": "via RSS abonnieren",
         "en": "subscribe via RSS",
@@ -703,6 +738,7 @@
         "ja-JP": "RSSで購読する"
     },
     "email.rss.suggestion_prefix": {
+        "ca": "Si ho prefereixes, també pots",
         "cs-CZ": "Pokud chceš, můžeš i",
         "de": "Wenn Sie möchten, können Sie auch",
         "en": "If you'd prefer, you can also",
@@ -723,6 +759,7 @@
         "ja-JP": "あるいは、ご希望であれば、"
     },
     "email.subscription.action.click_to_confirm": {
+        "ca": "[Fes clic aquí per confirmar]({{ confirmation_url }}) la teva subscripció a [{{ newsletter.name }}]({{ newsletter_link }})!",
         "cs-CZ": "[Klikni sem pro potvrzení]({{ confirmation_url }}), že chceš odebírat [{{ newsletter.name }}]({{ newsletter_link }})!",
         "de": "[Klicken Sie hier zur Bestätigung]({{ confirmation_url }}) Ihres Abonnements von [{{ newsletter.name }}]({{ newsletter_link }})!",
         "en": "[Click here to confirm]({{ confirmation_url }}) your subscription to [{{ newsletter.name }}]({{ newsletter_link }})!",
@@ -743,6 +780,7 @@
         "ja-JP": "[{{ newsletter.name }}]({{ newsletter_link }})への購読を確定するには、[こちらをクリック]({{ confirmation_url }})してください！"
     },
     "email.subscription.message.credit_card_charged_shortly": {
+        "ca": "Aviat veuràs el càrrec a la targeta de crèdit (o al mètode de pagament que hagis triat). Gràcies de nou per subscriure-t'hi!",
         "cs-CZ": "Za chvíli bys měl vidět strženou platbu na své kartě (nebo jinde, pokud platíš jiným způsobem). Ještě jednou dík za předplacení!",
         "de": "Die Belastung Ihrer Kreditkarte (oder der gewählten Zahlungsmethode) sollte in Kürze erfolgen. Nochmals vielen Dank für Ihr Abonnement!",
         "en": "You should see your credit card (or payment method of choice) charged shortly. Thanks again for subscribing!",
@@ -763,6 +801,7 @@
         "ja-JP": "まもなくクレジットカード（またはご選択いただいたお支払い方法）への請求が行われます。ご購読いただきありがとうございます！"
     },
     "email.subscription.message.not_charged_until_trial_ends": {
+        "ca": "No et cobrarem res fins que s'acabi la prova gratuïta. Gràcies de nou per subscriure-t'hi!",
         "cs-CZ": "Během zkušebního období ti nebudeme nic účtovat. Ještě jednou dík za předplacení!",
         "de": "Während Ihrer Testphase wird Ihnen nichts berechnet. Nochmals vielen Dank für Ihr Abonnement!",
         "en": "You won't be charged until your free trial ends. Thanks again for subscribing!",
@@ -783,6 +822,7 @@
         "ja-JP": "無料トライアル期間が終了するまで料金は請求されません。ご購読いただきありがとうございます！"
     },
     "email.subscription.message.free_trial_expired": {
+        "ca": "Hola! T'escric per dir-te que s'ha acabat la teva prova gratuïta de la subscripció de pagament a *{{ newsletter.name }}*. Continuaràs rebent els correus habituals que publico.",
         "cs-CZ": "Ahoj! Jen ti dávám vědět, že ti skončila zkušební doba předplatného u *{{ newsletter.name }}*. Stále ti ale budou chodit moje běžné e-maily.",
         "de": "Hallo! Ihre kostenlose Testphase für das Premium-Abo von *{{ newsletter.name }}* ist abgelaufen. Meine regulären Ausgaben erhalten Sie weiterhin.",
         "en": "Hey there! Just letting you know that your free trial of paid subscriptions at *{{ newsletter.name }}* has expired. You'll still receive regular emails that I publish.",
@@ -803,6 +843,7 @@
         "ja-JP": "こんにちは！{{ newsletter.name }} の有料購読の無料トライアル期間が終了いたしましたので、お知らせいたします。なお、今後も引き続き、配信される通常のメルマガはお届けします。"
     },
     "email.subscription.message.gift_subscription_ended": {
+        "ca": "Hola!\n\nLa teva subscripció de regal a **{{ newsletter_name }}** s'ha acabat.\n\nA partir d'ara només rebràs els correus no premium d'aquest butlletí (que continuen sent gratuïts).\n\nContinues tenint la subscripció al butlletí, però te'n pots donar de baixa quan vulguis pels canals habituals.",
         "cs-CZ": "Ahoj!\n\nTvé dárkové předplatné na **{{ newsletter_name }}** skončilo.\n\nOdteď budeš z tohoto newsletteru dostávat už jen nepremiové e-maily (stále zdarma).\n\nOdebíráš dál, ale můžeš to kdykoli běžnými způsoby zrušit.",
         "de": "Hallo!\n\nIhr Geschenkabonnement für **{{ newsletter_name }}** ist abgelaufen.\n\nSie erhalten ab jetzt nur noch die regulären Ausgaben dieses Newsletters. Diese bleiben für Sie kostenlos.\n\nSie sind weiterhin für den Newsletter angemeldet, können sich aber jederzeit über die üblichen Wege vom Newsletter abmelden.",
         "en": "Hello!\n\nYour gift subscription to **{{ newsletter_name }}** has ended.\n\nYou'll now only receive non-premium emails from this newsletter (still free of charge.)\n\nYou're still subscribed to the newsletter, but you can always unsubscribe from the newsletter via normal channels.",
@@ -823,6 +864,7 @@
         "ja-JP": "こんにちは！\n\n{{ newsletter_name }} の無料プレゼント購読期間が終了いたしました。\n\n今後は、本メルマガの通常の無料メールのみが配信されます（引き続き、料金は一切かかりません）。\n\n引き続きメルマガ自体には登録されていますが、配信停止をご希望の場合は、いつでも通常の配信停止手順からお手続きいただけます。"
     },
     "email.subscription.message.gift_subscription_ended_subject": {
+        "ca": "La teva subscripció de regal a {} s'ha acabat",
         "cs-CZ": "Vaše dárkové předplatné {} skončilo",
         "de": "Ihr Geschenkabonnement für {} ist abgelaufen",
         "en": "Your gift subscription to {} has ended",
@@ -843,6 +885,7 @@
         "ja-JP": "{} の無料プレゼント購読期間が終了しました。"
     },
     "email.subscription.message.gifted_subscription": {
+        "ca": "T'han regalat una subscripció a {}!",
         "cs-CZ": "Dostali jste předplatné {}!",
         "de": "Sie haben ein Abonnement für {} geschenkt bekommen!",
         "en": "You've been gifted a subscription to {}!",
@@ -863,6 +906,7 @@
         "ja-JP": "{} の有料購読がプレゼントされました！"
     },
     "email.subscription.message.if_you_didnt_subscribe": {
+        "ca": "Si no t'has subscrit a aquesta llista o no saps per què has rebut aquest correu, el pots esborrar. Si no fas clic a l'enllaç de dalt, la subscripció no s'activarà.",
         "cs-CZ": "Nevíš, proč ti přišel tenhle e-mail? Nechceš newsletter odebírat? V tom případě tuto zprávu smaž. Pokud na odkaz nahoře neklikneš, přihlášení se nedokončí.",
         "de": "Wenn Sie diesen Newsletter nicht abonniert haben oder sich nicht sicher sind, warum Sie diese E-Mail erhalten haben, können Sie diese löschen. Solange Sie nicht auf den oberen Link klicken, werden Sie nicht für den Newsletter angemeldet.",
         "en": "If you didn't subscribe to this list or you're not sure why you received this email, you can delete it. You will not be subscribed if you don't click on the link above.",
@@ -883,6 +927,7 @@
         "ja-JP": "このメールにお心当たりがない場合や、配信登録を希望されない場合は、そのままメールを削除していただいて問題ありません。上記のリンクをクリックしない限り、購読が開始されることはありません。"
     },
     "email.subscription.message.interested_in_receiving_all": {
+        "ca": "Vols rebre tots els correus de {{ newsletter.name }}?",
         "cs-CZ": "Chceš dostávat všechny e-maily od {{ newsletter.name }}?",
         "de": "Möchten Sie alle Ausgaben von {{ newsletter.name }} erhalten?",
         "en": "Interested in receiving all emails from {{ newsletter.name }}?",
@@ -903,6 +948,7 @@
         "ja-JP": "{{ newsletter.name }} からのすべてのメールの受信を希望しますか？"
     },
     "email.subscription.message.newsletter_name_is": {
+        "ca": "<em>{{ newsletter.name }}</em> és:",
         "cs-CZ": "<em>{{ newsletter.name }}</em> je:",
         "de": "<em>{{ newsletter.name }}</em> ist:",
         "en": "<em>{{ newsletter.name }}</em> is:",
@@ -923,6 +969,7 @@
         "ja-JP": "<em>{{ newsletter.name }}</em> とは："
     },
     "email.subscription.message.thank_you_for_gift": {
+        "ca": "Gràcies per regalar una subscripció a {}!",
         "cs-CZ": "Děkujeme za darování předplatného {}!",
         "de": "Vielen Dank für Ihr Geschenkabonnement für {}!",
         "en": "Thank you for your gift subscription to {}!",
@@ -943,6 +990,7 @@
         "ja-JP": "{} のプレゼント購読のお申込みありがとうございます！"
     },
     "email.subscription.message.thanks_for_purchasing_premium": {
+        "ca": "Gràcies per comprar una subscripció premium a **{{ newsletter.name }}**!",
         "cs-CZ": "Díky za zakoupení premium předplatného u **{{ newsletter.name }}**!",
         "de": "Vielen Dank für den Kauf eines Premium-Abonnements von **{{ newsletter.name }}**!",
         "en": "Thanks for purchasing a premium subscription to **{{ newsletter.name }}**!",
@@ -963,6 +1011,7 @@
         "ja-JP": "{{ newsletter.name }} のプレミアム購読へのお申込みありがとうございます！"
     },
     "email.subscription.message.thanks_for_starting_premium_trial": {
+        "ca": "Gràcies per començar la prova gratuïta d'una subscripció premium a **{{ newsletter.name }}**!",
         "cs-CZ": "Díky za zahájení zkušebního období premium předplatného u **{{ newsletter.name }}**!",
         "de": "Vielen Dank, dass Sie eine kostenlose Testphase eines Premium-Abonnements von **{{ newsletter.name }}** gestartet haben!",
         "en": "Thanks for starting a free trial of a premium subscription to **{{ newsletter.name }}**!",
@@ -983,6 +1032,7 @@
         "ja-JP": "{{ newsletter.name }} のプレミアム購読の無料トライアルへのお申込みありがとうございます！"
     },
     "email.subscription.message.thrilled_to_count_as_member": {
+        "ca": "M'alegra molt comptar amb tu. Si t'interessa, pots consultar tot l'arxiu premium del butlletí [aquí]({{ premium_archive_url }}). Si mai has de canviar la subscripció o el mètode de pagament, ho pots fer [aquí]({{ manage_subscription_url }}).",
         "cs-CZ": "Mám radost, že tě mohu přivítat mezi členy. Můžeš si projít kompletní [premium archiv]({{ premium_archive_url }}) mého newsletteru. Taky si můžeš kdykoliv [změnit své předplatné a způsob placení]({{ manage_subscription_url}}).",
         "de": "Ich freue mich sehr, Sie als Mitglied begrüßen zu dürfen. Wenn Sie interessiert sind, können Sie [hier]({{ premium_archive_url }}) das vollständige Premium-Archiv meines Newsletters durchsuchen. Wenn Sie Ihr Abonnement oder Ihre Zahlungsmethode ändern möchten, können Sie dies [hier]({{ manage_subscription_url }}) tun.",
         "en": "I'm thrilled to count you as a member. If you're interested, you can browse the full premium archives of my newsletter [here]({{ premium_archive_url }}). If you ever need to change your subscription or payment method, you can do so [here]({{ manage_subscription_url }}).",
@@ -1003,6 +1053,7 @@
         "ja-JP": "プレミアム会員になっていただき、大変嬉しく思っております！ご興味がございましたら、[こちら]({{ premium_archive_url }})からメルマガの過去のすべてのプレミアム限定記事をご覧いただけます。購読内容やお支払い方法の変更が必要な場合は、いつでも[こちら]({{ manage_subscription_url }})からお手続きいただけます。"
     },
     "email.subscription.message.unexpected_notice": {
+        "ca": "(No esperaves aquest correu o no et volies subscriure? Fes clic [aquí]({{ unsubscribe_url }}) per donar-te de baixa.)",
         "cs-CZ": "(Nečekaný e-mail? Možná jde o omyl. Pro odhlášení klikni [sem]({{ unsubscribe_url }}).)",
         "de": "(Haben Sie diese E-Mail nicht erwartet oder nicht absichtlich abonniert? Klicken Sie [hier]({{ unsubscribe_url }}), um sich abzumelden.)",
         "en": "(Not expecting this email, or didn't mean to subscribe? Click [here]({{ unsubscribe_url }}) to unsubscribe.)",
@@ -1023,6 +1074,7 @@
         "ja-JP": "（このメールにお心当たりがない場合、または配信を希望されない場合は、[こちら]({{ unsubscribe_url }})をクリックして配信を停止してください。）"
     },
     "email.subscription.message.you_are_in": {
+        "ca": "Ja hi ets!",
         "cs-CZ": "Přihlášeno!",
         "de": "Sie sind dabei!",
         "en": "You're in!",
@@ -1043,6 +1095,7 @@
         "ja-JP": "購読が完了しました！"
     },
     "email.subscription.message.you_are_in_welcome": {
+        "ca": "Ja hi ets! Et donem la benvinguda a",
         "cs-CZ": "Přihlášeno! Vítej v",
         "de": "Sie sind dabei! Willkommen bei",
         "en": "You're in! Welcome to",
@@ -1063,6 +1116,7 @@
         "ja-JP": "購読が完了しました！ようこそ。"
     },
     "email.subscription.title.confirm_subscription": {
+        "ca": "Confirma la subscripció",
         "cs-CZ": "Potvrď svůj odběr",
         "de": "Abonnement bestätigen",
         "en": "Confirm your subscription",
@@ -1083,6 +1137,7 @@
         "ja-JP": "購読を確定する"
     },
     "email.subscription.title.confirm_subscription_reminder": {
+        "ca": "Recordatori de confirmació",
         "cs-CZ": "Připomínka potvrzení",
         "de": "Bestätigungserinnerung",
         "en": "Confirmation reminder",
@@ -1103,6 +1158,7 @@
         "ja-JP": "購読確認のリマインダー"
     },
     "evening": {
+        "ca": "vespre",
         "cs-CZ": "večer",
         "de": "Abend",
         "en": "evening",
@@ -1123,6 +1179,7 @@
         "ja-JP": "夕方"
     },
     "midnight": {
+        "ca": "mitjanit",
         "cs-CZ": "půlnoc",
         "de": "Mitternacht",
         "en": "midnight",
@@ -1143,6 +1200,7 @@
         "ja-JP": "深夜"
     },
     "morning": {
+        "ca": "matí",
         "cs-CZ": "ráno",
         "de": "Morgen",
         "en": "morning",
@@ -1163,6 +1221,7 @@
         "ja-JP": "朝"
     },
     "noon": {
+        "ca": "migdia",
         "cs-CZ": "poledne",
         "de": "Mittag",
         "en": "noon",
@@ -1183,6 +1242,7 @@
         "ja-JP": "お昼"
     },
     "web.action.contact_author": {
+        "ca": "Contacta amb l'autor",
         "cs-CZ": "Kontaktovat autora",
         "de": "Autor kontaktieren",
         "en": "Contact author",
@@ -1203,6 +1263,7 @@
         "ja-JP": "配信者に連絡する"
     },
     "web.action.subscribe_as": {
+        "ca": "Subscriu-m'hi com a {email}",
         "cs-CZ": "Přihlásit se jako {email}",
         "de": "Als {email} abonnieren",
         "en": "Subscribe as {email}",
@@ -1223,6 +1284,7 @@
         "ja-JP": "{email} で購読する"
     },
     "web.action.take_me_to": {
+        "ca": "Porta'm a",
         "cs-CZ": "Vezmi mě na",
         "de": "Weiter zu",
         "en": "Take me to",
@@ -1243,6 +1305,7 @@
         "ja-JP": "次へ進む"
     },
     "web.button.cancel": {
+        "ca": "Cancel·la",
         "cs-CZ": "Zrušit",
         "de": "Abbrechen",
         "en": "Cancel",
@@ -1263,6 +1326,7 @@
         "ja-JP": "キャンセル"
     },
     "web.button.comment": {
+        "ca": "Comenta",
         "cs-CZ": "Napiš komentář",
         "de": "Kommentieren",
         "en": "Comment",
@@ -1283,6 +1347,7 @@
         "ja-JP": "コメント"
     },
     "web.button.comment_and_subscribe": {
+        "ca": "Comenta i subscriu-m'hi",
         "cs-CZ": "Napiš komentář a odebírej",
         "de": "Kommentieren und abonnieren",
         "en": "Comment and Subscribe",
@@ -1303,6 +1368,7 @@
         "ja-JP": "コメントして購読する"
     },
     "web.button.delete": {
+        "ca": "Suprimeix",
         "cs-CZ": "Smazat",
         "de": "Löschen",
         "en": "Delete",
@@ -1323,6 +1389,7 @@
         "ja-JP": "削除する"
     },
     "web.button.got_it": {
+        "ca": "Entesos",
         "cs-CZ": "Rozumím",
         "de": "Verstanden",
         "en": "Got it",
@@ -1343,6 +1410,7 @@
         "ja-JP": "了解しました"
     },
     "web.button.log_in": {
+        "ca": "Inicia la sessió",
         "cs-CZ": "Přihlásit se",
         "de": "Einloggen",
         "en": "Log in",
@@ -1363,6 +1431,7 @@
         "ja-JP": "ログインする"
     },
     "web.button.read_more": {
+        "ca": "Llegeix-ne més",
         "cs-CZ": "Číst dál",
         "de": "Weiterlesen",
         "en": "Read more",
@@ -1383,6 +1452,7 @@
         "ja-JP": "続きを読む"
     },
     "web.button.read_rest": {
+        "ca": "Llegeix la resta",
         "cs-CZ": "Přečíst zbytek",
         "de": "Den Rest lesen",
         "en": "Read the rest",
@@ -1403,6 +1473,7 @@
         "ja-JP": "続きをすべて読む"
     },
     "web.button.reply": {
+        "ca": "Respon",
         "cs-CZ": "Odpověz",
         "de": "Antworten",
         "en": "Reply",
@@ -1423,6 +1494,7 @@
         "ja-JP": "返信"
     },
     "web.button.reply_and_subscribe": {
+        "ca": "Respon i subscriu-m'hi",
         "cs-CZ": "Odpověz a odebírej",
         "de": "Antworten und Abonnieren",
         "en": "Reply and Subscribe",
@@ -1443,6 +1515,7 @@
         "ja-JP": "返信して購読する"
     },
     "web.button.reply_as_author": {
+        "ca": "Respon com a autor",
         "cs-CZ": "Odpověz jako autor",
         "de": "Als Autor antworten",
         "en": "Reply as author",
@@ -1463,6 +1536,7 @@
         "tr": "Yazar olarak yanıtla"
     },
     "web.button.report": {
+        "ca": "Denuncia",
         "cs-CZ": "Nahlásit",
         "de": "Melden",
         "en": "Report",
@@ -1483,6 +1557,7 @@
         "ja-JP": "報告"
     },
     "web.button.resubscribe": {
+        "ca": "Torna a subscriure-m'hi",
         "cs-CZ": "Přihlásit se znovu",
         "de": "Erneut abonnieren",
         "en": "Resubscribe",
@@ -1503,6 +1578,7 @@
         "ja-JP": "再購読する"
     },
     "web.button.save": {
+        "ca": "Desa",
         "cs-CZ": "Uložit",
         "de": "Speichern",
         "en": "Save",
@@ -1523,6 +1599,7 @@
         "ja-JP": "保存する"
     },
     "web.button.send_comment": {
+        "ca": "Envia el comentari",
         "cs-CZ": "Odeslat komentář",
         "de": "Kommentar senden",
         "en": "Send Comment",
@@ -1543,6 +1620,7 @@
         "ja-JP": "コメントを送信"
     },
     "web.button.subscribe": {
+        "ca": "Subscriu-m'hi",
         "cs-CZ": "Odebírej",
         "de": "Abonnieren",
         "en": "Subscribe",
@@ -1563,6 +1641,7 @@
         "ja-JP": "購読する"
     },
     "web.button.subscribe_to_comment": {
+        "ca": "Subscriu-t'hi per comentar",
         "cs-CZ": "Odebírej komentáře",
         "de": "Kommentare abonnieren",
         "en": "Subscribe to comment",
@@ -1583,6 +1662,7 @@
         "ja-JP": "購読してコメントする"
     },
     "web.button.unsubscribe": {
+        "ca": "Dona'm de baixa",
         "cs-CZ": "Zrušit odebírání",
         "de": "Abmelden",
         "en": "Unsubscribe",
@@ -1603,6 +1683,7 @@
         "ja-JP": "配信停止"
     },
     "web.button.update": {
+        "ca": "Actualitza",
         "cs-CZ": "Aktualizovat",
         "de": "Aktualisieren",
         "en": "Update",
@@ -1623,6 +1704,7 @@
         "ja-JP": "更新"
     },
     "web.button.upgrade": {
+        "ca": "Millora",
         "cs-CZ": "Upgradovat",
         "de": "Upgraden",
         "en": "Upgrade",
@@ -1643,6 +1725,7 @@
         "ja-JP": "アップグレード"
     },
     "web.button.upgrade_subscription": {
+        "ca": "Millora la subscripció",
         "cs-CZ": "Upgradovat předplatné",
         "de": "Abonnement upgraden",
         "en": "Upgrade subscription",
@@ -1663,6 +1746,7 @@
         "ja-JP": "購読をアップグレードする"
     },
     "web.button.upgrade_to_comment": {
+        "ca": "Millora la subscripció per comentar",
         "cs-CZ": "Pro komentování je potřeba mít předplatné",
         "de": "Upgrade erforderlich, um zu kommentieren",
         "en": "Upgrade to comment",
@@ -1683,6 +1767,7 @@
         "ja-JP": "アップグレードしてコメントする"
     },
     "web.button.upgrade_to_read_rest": {
+        "ca": "Millora la subscripció per llegir la resta",
         "cs-CZ": "Upgradovat pro přečtení zbytku",
         "de": "Upgraden, um den Rest zu lesen",
         "en": "Upgrade to read the rest",
@@ -1703,6 +1788,7 @@
         "ja-JP": "アップグレードして続きをすべて読む"
     },
     "web.button.view_archives": {
+        "ca": "Mostra l'arxiu",
         "cs-CZ": "Zobrazit archivy",
         "de": "Archive anzeigen",
         "en": "View archives",
@@ -1723,6 +1809,7 @@
         "ja-JP": "アーカイブを見る"
     },
     "web.cadence.annual": {
+        "ca": "Anual",
         "cs-CZ": "Ročně",
         "de": "Jährlich",
         "en": "Annual",
@@ -1743,6 +1830,7 @@
         "ja-JP": "年払い"
     },
     "web.cadence.monthly": {
+        "ca": "Mensual",
         "cs-CZ": "Měsíčně",
         "de": "Monatlich",
         "en": "Monthly",
@@ -1763,6 +1851,7 @@
         "ja-JP": "月払い"
     },
     "web.cadence.one_time": {
+        "ca": "Pagament únic",
         "cs-CZ": "Jednorázově",
         "de": "Einmalig",
         "en": "One-time",
@@ -1783,6 +1872,7 @@
         "ja-JP": "1回限り"
     },
     "web.comment.error.account_invalid": {
+        "ca": "El compte no és vàlid.",
         "cs-CZ": "Účet není platný.",
         "de": "Account ist ungültig.",
         "en": "Account is not valid.",
@@ -1803,6 +1893,7 @@
         "ja-JP": "アカウントが無効です。"
     },
     "web.comment.error.cant_create_subscriber": {
+        "ca": "No es pot crear el subscriptor",
         "cs-CZ": "Nelze vytvořit odběratele.",
         "de": "Abonnent kann nicht erstellt werden.",
         "en": "Can't create subscriber",
@@ -1823,6 +1914,7 @@
         "ja-JP": "購読者を作成できません。"
     },
     "web.comment.error.comment_already_exists": {
+        "ca": "Aquest comentari ja existeix.",
         "cs-CZ": "Tento komentář již existuje.",
         "de": "Dieser Kommentar existiert bereits.",
         "en": "This comment already exists.",
@@ -1843,6 +1935,7 @@
         "ja-JP": "このコメントは既に存在します。"
     },
     "web.comment.error.commenter_invalid": {
+        "ca": "L'autor del comentari no és vàlid.",
         "cs-CZ": "Komentátor není platný.",
         "de": "Kommentator ist ungültig.",
         "en": "Commenter is not valid.",
@@ -1863,6 +1956,7 @@
         "ja-JP": "コメント投稿者が無効です。"
     },
     "web.comment.error.commenting_disabled": {
+        "ca": "Els comentaris estan desactivats.",
         "cs-CZ": "Komentování je zakázáno.",
         "de": "Kommentieren ist deaktiviert.",
         "en": "Commenting is disabled.",
@@ -1883,6 +1977,7 @@
         "ja-JP": "コメントは無効化されています。"
     },
     "web.comment.error.email_invalid": {
+        "ca": "L'adreça electrònica no és vàlida.",
         "cs-CZ": "E-mailová adresa není platná.",
         "de": "Die E-Mail-Adresse ist ungültig.",
         "en": "The email address is not valid.",
@@ -1903,6 +1998,7 @@
         "ja-JP": "メールアドレスが正しくありません。"
     },
     "web.comment.error.no_permission": {
+        "ca": "No tens permís per comentar en nom del butlletí.",
         "cs-CZ": "Nemáte oprávnění komentovat jako newsletter.",
         "de": "Sie haben keine Berechtigung, als Newsletter zu kommentieren.",
         "en": "You don't have permission to comment as the newsletter.",
@@ -1923,6 +2019,7 @@
         "ja-JP": "このメルマガにコメントする権限がありません。"
     },
     "web.comment.error.sign_in_required": {
+        "ca": "Hem enviat un enllaç d'inici de sessió a aquesta adreça. Obre'l i torna a publicar el comentari.",
         "cs-CZ": "Na tuto adresu jsme poslali odkaz pro přihlášení. Otevřete ho a pak komentář odešlete znovu.",
         "de": "Wir haben einen Anmeldelink an diese Adresse gesendet. Öffnen Sie ihn und senden Sie Ihren Kommentar dann erneut.",
         "en": "We sent a sign-in link to this address. Open it, then post your comment again.",
@@ -1943,6 +2040,7 @@
         "ja-JP": "このアドレスにサインインリンクを送信しました。リンクを開いてから、もう一度コメントを投稿してください。"
     },
     "web.comment.error.subscriber_already_exists": {
+        "ca": "Aquesta adreça electrònica ja està subscrita.",
         "cs-CZ": "Tento e-mail je již přihlášen.",
         "de": "Diese E-Mail-Adresse ist bereits angemeldet.",
         "en": "This email address is already subscribed.",
@@ -1963,6 +2061,7 @@
         "ja-JP": "このメールアドレスはすでに登録されています。"
     },
     "web.comment.error.subscriber_blocked": {
+        "ca": "Ara mateix no es pot fer la subscripció.",
         "cs-CZ": "Nelze se přihlásit v tuto chvíli.",
         "de": "Abonnement ist derzeit nicht möglich.",
         "en": "Unable to subscribe at this time.",
@@ -1983,6 +2082,7 @@
         "ja-JP": "現在、購読手続きを完了できません。時間を置いてもう一度お試しください。"
     },
     "web.comment.error.subscriber_invalid": {
+        "ca": "El subscriptor no és vàlid.",
         "cs-CZ": "Odběratel není platný.",
         "de": "Abonnent ist ungültig.",
         "en": "Subscriber is not valid.",
@@ -2003,6 +2103,7 @@
         "ja-JP": "購読者が無効です。"
     },
     "web.comment.error.subscriber_not_paid": {
+        "ca": "El subscriptor no ha pagat.",
         "cs-CZ": "Odběratel není zaplacen.",
         "de": "Abonnent hat nicht bezahlt.",
         "en": "Subscriber has not paid.",
@@ -2023,6 +2124,7 @@
         "ja-JP": "購読者の支払いが完了していません。"
     },
     "web.comment.error.subscriber_suppressed": {
+        "ca": "Aquesta adreça electrònica no es pot subscriure.",
         "cs-CZ": "Tento e-mail nemůže být přihlášen.",
         "de": "Diese E-Mail-Adresse kann nicht angemeldet werden.",
         "en": "This email address cannot be subscribed.",
@@ -2043,6 +2145,7 @@
         "ja-JP": "このメールアドレスは購読できません。"
     },
     "web.comment.error.text_empty": {
+        "ca": "El text del comentari no pot estar buit.",
         "cs-CZ": "Text komentáře nemůže být prázdný.",
         "de": "Kommentartext darf nicht leer sein.",
         "en": "Comment text cannot be empty.",
@@ -2063,6 +2166,7 @@
         "ja-JP": "コメントを入力してください。"
     },
     "web.comment.error.text_invalid": {
+        "ca": "El text del comentari no és vàlid.",
         "cs-CZ": "Text komentáře není platný.",
         "de": "Kommentartext ist ungültig.",
         "en": "Comment text is not valid.",
@@ -2083,6 +2187,7 @@
         "ja-JP": "コメントの内容が正しくありません。"
     },
     "web.comment.form.add_comment": {
+        "ca": "Afegeix un comentari",
         "cs-CZ": "Přidat komentář",
         "de": "Kommentar hinzufügen",
         "en": "Add a comment",
@@ -2103,6 +2208,7 @@
         "ja-JP": "コメントを追加"
     },
     "web.comment.label.anonymous": {
+        "ca": "Anònim",
         "cs-CZ": "Anonym",
         "de": "Anonym",
         "en": "Anonymous",
@@ -2123,6 +2229,7 @@
         "tr": "Anonim"
     },
     "web.comment.label.author": {
+        "ca": "Autor",
         "cs-CZ": "Autor",
         "de": "Autor",
         "en": "Author",
@@ -2143,6 +2250,7 @@
         "tr": "Yazar"
     },
     "web.comment.message.awaiting_confirmation": {
+        "ca": "Només tu pots veure aquest comentari: per publicar-lo, confirma la subscripció amb el correu que t'hem enviat.",
         "cs-CZ": "Tento komentář vidíš zatím jen ty — potvrď odběr přes e-mail, který jsme ti poslali, a zveřejní se.",
         "de": "Nur Sie können diesen Kommentar sehen — bestätigen Sie Ihr Abonnement über die E-Mail in Ihrem Posteingang, um ihn zu veröffentlichen.",
         "en": "Only you can see this comment — confirm your subscription via the email in your inbox to publish it.",
@@ -2163,6 +2271,7 @@
         "ja-JP": "このコメントはあなたにのみ表示されています。公開するには、受信トレイのメールから購読を確認してください。"
     },
     "web.comment.message.delete_warning": {
+        "ca": "Si suprimeixes aquest comentari, desapareixerà del correu i també se'n suprimiran les respostes.",
         "cs-CZ": "Smazání tohoto komentáře jej odstraní z e-mailu a také smaže všechny odpovědi na něj.",
         "de": "Das Löschen dieses Kommentars entfernt ihn aus der E-Mail und löscht auch alle Antworten darauf.",
         "en": "Deleting this comment will remove it from the email, and will also delete any replies to it.",
@@ -2183,6 +2292,7 @@
         "ja-JP": "このコメントを削除すると、メール内から削除され、このコメントに対する返信もすべて削除されます。"
     },
     "web.comment.message.delete_confirm": {
+        "ca": "Segur que vols suprimir aquest comentari?",
         "cs-CZ": "Opravdu chcete tento komentář smazat?",
         "nl-NL": "Weet je zeker dat je deze reactie wilt verwijderen?",
         "en": "Are you sure you want to delete this comment?",
@@ -2203,6 +2313,7 @@
         "sv-SE": "Är du säker på att du vill ta bort den här kommentaren?"
     },
     "web.comment.message.error": {
+        "ca": "Hi ha hagut un error en publicar el comentari",
         "cs-CZ": "Kvůli chybě se nepovedlo přidat tvůj komentář",
         "de": "Beim Veröffentlichen Ihres Kommentars ist ein Fehler aufgetreten",
         "en": "There was an error when trying to post your comment",
@@ -2223,6 +2334,7 @@
         "ja-JP": "コメントの投稿中にエラーが発生しました。"
     },
     "web.comment.message.join_discussion": {
+        "ca": "Afegeix-te a la conversa:",
         "cs-CZ": "Připojit se k diskuzi:",
         "de": "Beteiligen Sie sich an der Diskussion:",
         "en": "Join the discussion:",
@@ -2243,6 +2355,7 @@
         "ja-JP": "コメントを投稿する"
     },
     "web.comment.message.subscribe_disclosure": {
+        "ca": "En publicar aquest comentari, et subscriuràs al butlletí amb l'adreça electrònica que indiquis.",
         "cs-CZ": "Odesláním tohoto komentáře se přihlásíš k odběru tohoto newsletteru s e-mailovou adresou, kterou zadáš.",
         "de": "Wenn Sie diesen Kommentar veröffentlichen, abonnieren Sie diesen Newsletter mit der eingegebenen E-Mail-Adresse.",
         "en": "Posting this comment will subscribe you to this newsletter with the email address you enter.",
@@ -2263,6 +2376,7 @@
         "ja-JP": "コメントを投稿すると、入力したメールアドレスでこのメルマガが購読されます。"
     },
     "web.email.attachment.download": {
+        "ca": "Baixa",
         "cs-CZ": "Stáhnout",
         "de": "Herunterladen",
         "en": "Download",
@@ -2283,6 +2397,7 @@
         "ja-JP": "ダウンロード"
     },
     "web.email.deleted.callout": {
+        "ca": "Aquest correu s'ha suprimit, però encara el pots llegir si tens la sessió iniciada com a autor.",
         "cs-CZ": "Tento e-mail je smazaný. Můžeš si jej přečíst pouze pokud se přihlásíš jako jeho autor.",
         "de": "Diese E-Mail wurde gelöscht, aber Sie können sie weiterhin lesen, wenn Sie als Autor angemeldet sind.",
         "en": "This email has been deleted, but you can still read it while logged in as the author.",
@@ -2303,6 +2418,7 @@
         "ja-JP": "このメールは削除されましたが、作成者としてログインしている間は引き続き閲覧可能です。"
     },
     "web.email.issue_summary.archives_link": {
+        "ca": "També pots consultar <a href=\"{{ archive_url }}\">l'arxiu complet</a> d'aquest butlletí.",
         "cs-CZ": "Taky můžeš procházet <a href=\"{{ archive_url }}\">plný archiv</a> tohoto newsletteru.",
         "de": "Sie können auch das <a href=\"{{ archive_url }}\">vollständige Archiv</a> dieses Newsletters durchsuchen.",
         "en": "You can also browse the <a href=\"{{ archive_url }}\">full archives</a> of this newsletter.",
@@ -2323,6 +2439,7 @@
         "ja-JP": "このメルマガのすべてのアーカイブもご覧いただけます。"
     },
     "web.email.issue_summary.draft": {
+        "ca": "Acabes de llegir un esborrany d'un número de {{ newsletter.name }}.",
         "cs-CZ": "Právě čteš pracovní verzi vydání {{ newsletter.name }}.",
         "de": "Sie haben gerade den Entwurf einer Ausgabe von {{ newsletter.name }} gelesen.",
         "en": "You just read a draft issue of {{ newsletter.name }}.",
@@ -2343,6 +2460,7 @@
         "ja-JP": "こちらは、{{ newsletter.name }} の下書き（プレビュー）です。"
     },
     "web.email.issue_summary.no_issue_number": {
+        "ca": "Acabes de llegir un número de {{ newsletter.name }}.",
         "cs-CZ": "Právě čteš vydání {{ newsletter.name }}.",
         "de": "Sie haben gerade eine Ausgabe von {{ newsletter.name }} gelesen.",
         "en": "You just read an issue of {{ newsletter.name }}.",
@@ -2363,6 +2481,7 @@
         "ja-JP": "こちらは、{{ newsletter.name }} です。"
     },
     "web.email.issue_summary.with_issue_number": {
+        "ca": "Acabes de llegir el número {{ email.secondary_id }} de {{ newsletter.name }}.",
         "cs-CZ": "Právě čteš {{ email.secondary_id }}. vydání {{ newsletter.name }}.",
         "de": "Sie haben gerade Ausgabe Nr. {{ email.secondary_id }} von {{ newsletter.name }} gelesen.",
         "en": "You just read issue #{{ email.secondary_id }} of {{ newsletter.name }}.",
@@ -2383,6 +2502,7 @@
         "ja-JP": "こちらは、{{ newsletter.name }} の第 {{ email.secondary_id }} 号です。"
     },
     "web.email.navigation.newer": {
+        "ca": "Més recent",
         "cs-CZ": "Novější",
         "de": "Neuer",
         "en": "Newer",
@@ -2403,6 +2523,7 @@
         "ja-JP": "新しい記事"
     },
     "web.email.navigation.older": {
+        "ca": "Més antic",
         "cs-CZ": "Starší",
         "de": "Älter",
         "en": "Older",
@@ -2423,6 +2544,7 @@
         "ja-JP": "古い記事"
     },
     "web.email.share.header": {
+        "ca": "Comparteix aquest correu:",
         "cs-CZ": "Sdílej toto email:",
         "de": "Teilen Sie diese E-Mail:",
         "en": "Share this email:",
@@ -2443,6 +2565,7 @@
         "ja-JP": "このメールをシェアする"
     },
     "web.email.social.links_header": {
+        "ca": "Continua la conversa:",
         "cs-CZ": "Pokračuj v konverzaci:",
         "de": "Setzen Sie das Gespräch fort:",
         "en": "Continue the conversation:",
@@ -2463,6 +2586,7 @@
         "ja-JP": "続きはこちら："
     },
     "web.email.subscription.form_text": {
+        "ca": "No et perdis el que vindrà. Subscriu-te a {{ newsletter.name }}:",
         "cs-CZ": "Nezmeškej další vydání! Odebírej {{ newsletter.name }}:",
         "de": "Verpassen Sie nicht, was als Nächstes kommt. Abonnieren Sie {{ newsletter.name }}:",
         "en": "Don't miss what's next. Subscribe to {{ newsletter.name }}:",
@@ -2483,6 +2607,7 @@
         "ja-JP": "次回の配信もお見逃しなく！{{ newsletter.name }} のメルマガ購読はこちら："
     },
     "web.form.hint.select_multiple": {
+        "ca": "Tria'n tantes com vulguis",
         "cs-CZ": "Vyberte, kolik chcete",
         "de": "Sie können beliebig viele Optionen auswählen.",
         "en": "Pick as many as you like",
@@ -2503,6 +2628,7 @@
         "ja-JP": "いくつでも選べます"
     },
     "web.form.label.any_comment": {
+        "ca": "Algun comentari",
         "cs-CZ": "Jakýkoli komentář",
         "de": "Irgendein Kommentar",
         "en": "Any Comment",
@@ -2523,6 +2649,7 @@
         "ja-JP": "すべてのコメント"
     },
     "web.form.label.card": {
+        "ca": "Targeta",
         "cs-CZ": "Karta",
         "de": "Karte",
         "en": "Card",
@@ -2543,6 +2670,7 @@
         "ja-JP": "カード"
     },
     "web.form.label.card_cvc": {
+        "ca": "CVC",
         "cs-CZ": "CVC",
         "de": "CVC",
         "en": "CVC",
@@ -2563,6 +2691,7 @@
         "ja-JP": "セキュリティコード（CVC）"
     },
     "web.form.label.card_expiry": {
+        "ca": "Caducitat",
         "cs-CZ": "Platnost",
         "de": "Ablaufdatum",
         "en": "Expiry",
@@ -2583,6 +2712,7 @@
         "ja-JP": "有効期限"
     },
     "web.form.label.card_number": {
+        "ca": "Número de targeta",
         "cs-CZ": "Číslo karty",
         "de": "Kartennummer",
         "en": "Card number",
@@ -2603,6 +2733,7 @@
         "ja-JP": "カード番号"
     },
     "web.form.label.email": {
+        "ca": "Adreça electrònica",
         "cs-CZ": "E-mail",
         "de": "E-Mail",
         "en": "Email",
@@ -2623,6 +2754,7 @@
         "ja-JP": "メールアドレス"
     },
     "web.form.label.email_for_sign_in": {
+        "ca": "Adreça electrònica per a l'enllaç d'inici de sessió",
         "cs-CZ": "E-mailová adresa pro přihlašovací odkaz",
         "de": "E-Mail-Adresse für den Anmeldelink",
         "en": "Email address for sign-in link",
@@ -2643,6 +2775,7 @@
         "ja-JP": "サインイン用リンクの送信先メールアドレス"
     },
     "web.form.label.gift": {
+        "ca": "És un regal",
         "cs-CZ": "Toto je dárek",
         "de": "Dies ist ein Geschenk",
         "en": "This is a gift",
@@ -2663,6 +2796,7 @@
         "ja-JP": "ギフトとして贈る"
     },
     "web.form.label.gift_message": {
+        "ca": "Missatge per al regal",
         "cs-CZ": "Zpráva pro dárka",
         "de": "Nachricht für das Geschenk",
         "en": "Message for the gift",
@@ -2683,6 +2817,7 @@
         "ja-JP": "ギフトメッセージ"
     },
     "web.form.label.promo_code": {
+        "ca": "Codi promocional",
         "cs-CZ": "Promo kód",
         "de": "Aktionscode",
         "en": "Promo code",
@@ -2703,6 +2838,7 @@
         "ja-JP": "プロモコード"
     },
     "web.form.label.choose_your_amount": {
+        "ca": "Tria l'import",
         "cs-CZ": "Zvolte svou částku",
         "de": "Wählen Sie Ihren Betrag",
         "en": "Choose your amount",
@@ -2723,6 +2859,7 @@
         "ja-JP": "金額を選択してください"
     },
     "web.form.label.reason": {
+        "ca": "Motiu",
         "cs-CZ": "Důvod",
         "de": "Grund",
         "en": "Reason",
@@ -2743,6 +2880,7 @@
         "ja-JP": "理由"
     },
     "web.form.label.referral_code": {
+        "ca": "Codi de recomanació",
         "cs-CZ": "Kód odkazu",
         "de": "Empfehlungscode",
         "en": "Referral Code",
@@ -2763,6 +2901,7 @@
         "ja-JP": "紹介コード"
     },
     "web.form.option.none_of_above": {
+        "ca": "Cap de les anteriors",
         "cs-CZ": "Žádné z výše uvedených",
         "de": "Nichts des oben Genannten",
         "en": "None of the above",
@@ -2783,6 +2922,7 @@
         "ja-JP": "上記のいずれでもない"
     },
     "web.form.option.select": {
+        "ca": "Selecciona una opció",
         "cs-CZ": "Vyber si možnost",
         "de": "Option auswählen",
         "en": "Select an option",
@@ -2803,6 +2943,7 @@
         "ja-JP": "オプションを選択"
     },
     "web.form.placeholder.add_a_personal_message": {
+        "ca": "Afegeix un missatge personal...",
         "cs-CZ": "Přidejte osobní zprávu...",
         "de": "Fügen Sie eine persönliche Nachricht hinzu...",
         "en": "Add a personal message...",
@@ -2823,6 +2964,7 @@
         "ja-JP": "メッセージを追加..."
     },
     "web.form.placeholder.email_address": {
+        "ca": "La teva adreça electrònica",
         "cs-CZ": "Tvá e-mailová adresa",
         "de": "Ihre E-Mail-Adresse",
         "en": "Your email address",
@@ -2843,6 +2985,7 @@
         "ja-JP": "メールアドレス"
     },
     "web.form.placeholder.recipient_email": {
+        "ca": "Qui rebrà el regal?",
         "en": "Who's the recipient of the gift?",
         "es": "¿A quién le regalo?",
         "it": "Chi è il destinatario del regalo?",
@@ -2863,6 +3006,7 @@
         "ja-JP": "お届け先の情報"
     },
     "web.form.placeholder.promo_code": {
+        "ca": "Tens un codi promocional?",
         "cs-CZ": "Máte promo kód?",
         "de": "Haben Sie einen Aktionscode?",
         "en": "Have a promo code?",
@@ -2883,6 +3027,7 @@
         "ja-JP": "プロモコードをお持ちですか？"
     },
     "web.form.placeholder.email_with_example": {
+        "ca": "La teva adreça electrònica (tu@example.com)",
         "cs-CZ": "Tvá e-mailová adresa (ty@priklad.cz)",
         "de": "Ihre E-Mail-Adresse (sie@beispiel.de)",
         "en": "Your email (you@example.com)",
@@ -2903,6 +3048,7 @@
         "ja-JP": "メールアドレス（例：you@example.com）"
     },
     "web.form.placeholder.referral_code": {
+        "ca": "Introdueix el codi de 6 lletres",
         "cs-CZ": "Zadejte 6místný kód",
         "de": "6-Buchstaben-Code eingeben",
         "en": "Enter 6-letter code",
@@ -2923,6 +3069,7 @@
         "ja-JP": "6桁のコードを入力してください"
     },
     "web.form.placeholder.search": {
+        "ca": "Cerca...",
         "cs-CZ": "Hledej...",
         "de": "Suchen...",
         "en": "Search...",
@@ -2943,6 +3090,7 @@
         "ja-JP": "検索..."
     },
     "web.form.placeholder.what_do_you_think": {
+        "ca": "Què en penses?",
         "cs-CZ": "Co si myslíš?",
         "de": "Was meinen Sie?",
         "en": "What do you think?",
@@ -2963,6 +3111,7 @@
         "ja-JP": "ご感想をお聞かせください"
     },
     "web.form.placeholder.write_thoughts": {
+        "ca": "Escriu aquí què en penses...",
         "cs-CZ": "Napište své myšlenky zde...",
         "de": "Schreiben Sie hier Ihre Gedanken...",
         "en": "Write your thoughts here...",
@@ -2983,6 +3132,7 @@
         "ja-JP": "こちらにご意見やご感想をご記入ください..."
     },
     "web.form.placeholder.your_name": {
+        "ca": "El teu nom",
         "cs-CZ": "Tvé jméno",
         "de": "Ihr Name",
         "en": "Your name",
@@ -3003,6 +3153,7 @@
         "ja-JP": "お名前"
     },
     "web.form.validation.email_didnt_work": {
+        "ca": "Aquesta adreça electrònica no ha funcionat! Prova'n una altra.",
         "cs-CZ": "Tato e-mailová adresa nefungovala! Zkus prosím jinou.",
         "de": "Diese E-Mail-Adresse hat nicht funktioniert! Bitte versuchen Sie eine andere.",
         "en": "That email didn't work! Please try another.",
@@ -3023,6 +3174,7 @@
         "ja-JP": "そのメールアドレスは登録できませんでした。別のアドレスでお試しください。"
     },
     "web.form.validation.email_lowercase": {
+        "ca": "Fes servir 'email' (tot en minúscules) per indicar una adreça electrònica en aquest punt d'accés, en comptes de 'Email' o 'EMAIL'.",
         "cs-CZ": "Použij prosím 'email' (vše malá písmena) pro zadání e-mailové adresy, ne 'Email' nebo 'EMAIL'.",
         "de": "Bitte verwenden Sie 'email' (alles kleingeschrieben), um eine E-Mail-Adresse an diesen Endpunkt zu senden, anstatt 'Email' oder 'EMAIL'.",
         "en": "Please use 'email' (all lowercase) to supply an email address to this endpoint, rather than 'Email' or 'EMAIL'.",
@@ -3043,6 +3195,7 @@
         "ja-JP": "メールアドレスにはすべて小文字を使用してください。"
     },
     "web.form.validation.email_malformed": {
+        "ca": "Aquesta adreça electrònica no està ben escrita! Revisa-la.",
         "cs-CZ": "Tato e-mailová adresa je nesprávně formátovaná! Prosím zkontroluj ji.",
         "de": "Diese E-Mail-Adresse ist falsch formatiert! Bitte überprüfen Sie sie.",
         "en": "That email is malformed! Please double check it.",
@@ -3063,6 +3216,7 @@
         "ja-JP": "メールアドレスの形式が正しくありません。入力内容をもう一度ご確認ください。"
     },
     "web.form.validation.email_required": {
+        "ca": "Indica una adreça electrònica.",
         "cs-CZ": "Prosím zadej e-mailovou adresu.",
         "de": "Bitte geben Sie eine E-Mail-Adresse an.",
         "en": "Please include an email address.",
@@ -3083,6 +3237,7 @@
         "ja-JP": "メールアドレスを入力してください。"
     },
     "web.form.validation.email_retry": {
+        "ca": "Torna enrere i prova-ho de nou amb una adreça electrònica vàlida.",
         "cs-CZ": "Vrať se prosím a zkus to znovu s platnou e-mailovou adresou.",
         "de": "Bitte gehen Sie zurück und versuchen Sie es erneut mit einer gültigen E-Mail-Adresse.",
         "en": "Please go back and try again with a valid email address.",
@@ -3103,6 +3258,7 @@
         "ja-JP": "前の画面に戻り、有効なメールアドレスを入力してもう一度お試しください。"
     },
     "web.form.validation.required_fields": {
+        "ca": "Omple els camps obligatoris: {fields}",
         "cs-CZ": "Prosím vyplň povinná pole: {fields}",
         "de": "Bitte füllen Sie die erforderlichen Felder aus: {fields}",
         "en": "Please fill in required fields: {fields}",
@@ -3123,6 +3279,7 @@
         "ja-JP": "必須項目を入力してください：{fields}"
     },
     "web.form.validation.tag_too_long": {
+        "ca": "Etiqueta massa llarga",
         "cs-CZ": "Štítek je příliš dlouhý",
         "de": "Tag ist zu lang",
         "en": "Tag too long",
@@ -3143,6 +3300,7 @@
         "ja-JP": "タグが長すぎます"
     },
     "web.message.archive_disabled_description": {
+        "ca": "L'arxiu públic d'aquest butlletí està desactivat. Encara pots subscriure-t'hi aquí sota per rebre les publicacions noves.",
         "cs-CZ": "Veřejný archiv tohoto newsletteru je vypnutý. Můžeš se ale přihlásit níže k odběru nových e-mailů.",
         "de": "Das öffentliche Archiv dieses Newsletters ist deaktiviert. Sie können ihn aber unten abonnieren, um neue Beiträge zu erhalten.",
         "en": "This newsletter's public archive is turned off. You can still subscribe below to receive new posts.",
@@ -3163,6 +3321,7 @@
         "ja-JP": "このメルマガのアーカイブは公開されていません。以下のフォームからご登録いただくことで、次回からの新着記事を受け取ることができます。"
     },
     "web.message.empty.author_no_emails": {
+        "ca": "L'autor d'aquest butlletí encara no ha publicat cap correu públic! Quan ho faci, el trobaràs aquí.",
         "cs-CZ": "Autor tohoto newsletteru zatím nezveřejnil žádné veřejné e-maily! Když to udělá, budou zde.",
         "de": "Bisher gibt es hier keine öffentlichen Ausgaben. Sobald die erste erscheint, finden Sie sie hier.",
         "en": "The author of this newsletter hasn't published any public emails yet! When they do, this is where they'll be.",
@@ -3183,6 +3342,7 @@
         "ja-JP": "このメルマガでは、まだ公開記事が配信されていません。記事が発行されると、こちらに一覧として表示されます。"
     },
     "web.message.empty.no_emails_published": {
+        "ca": "Aquest autor encara no ha publicat cap correu.",
         "cs-CZ": "Tento autor zatím žádné e-maily neposlal.",
         "de": "Dieser Autor hat noch keine E-Mails veröffentlicht.",
         "en": "This author hasn't published any emails yet.",
@@ -3203,6 +3363,7 @@
         "ja-JP": "まだ記事が公開されていません。"
     },
     "web.message.error.archive_unavailable": {
+        "ca": "Arxiu no disponible",
         "cs-CZ": "Archiv není k dispozici",
         "de": "Archiv nicht verfügbar",
         "en": "Archive unavailable",
@@ -3223,6 +3384,7 @@
         "ja-JP": "アーカイブ記事はご利用いただけません"
     },
     "web.message.error.check_newsletter_name": {
+        "ca": "Comprova el nom del butlletí i torna-ho a provar.",
         "cs-CZ": "Zkontroluj prosím název newsletteru a zkus to znovu.",
         "de": "Bitte überprüfen Sie den Newsletter-Namen und versuchen Sie es erneut.",
         "en": "Please check the newsletter name and try again.",
@@ -3243,6 +3405,7 @@
         "ja-JP": "メルマガ名をご確認の上、もう一度お試しください。"
     },
     "web.message.error.email_not_found": {
+        "ca": "No s'ha trobat el correu",
         "cs-CZ": "E-mail nenalezen",
         "de": "E-Mail nicht gefunden",
         "en": "Email not found",
@@ -3263,6 +3426,7 @@
         "ja-JP": "メールアドレスが登録されていません"
     },
     "web.message.error.email_oops": {
+        "ca": "Vaja! Aquest correu",
         "cs-CZ": "Ups! Tento e-mail",
         "de": "Hoppla! Diese E-Mail",
         "en": "Oops! This email",
@@ -3283,6 +3447,7 @@
         "ja-JP": "メールアドレスに誤りがあります"
     },
     "web.message.error.generic": {
+        "ca": "S'ha produït un error. Torna-ho a provar.",
         "cs-CZ": "Stala se chyba. Zkus to prosím znovu.",
         "de": "Ein Fehler ist aufgetreten. Bitte versuchen Sie es erneut.",
         "en": "An error occurred. Please try again.",
@@ -3303,6 +3468,7 @@
         "ja-JP": "エラーが発生しました。もう一度お試しください。"
     },
     "web.message.error.newsletter_not_found": {
+        "ca": "No hi ha cap butlletí amb el nom {username}",
         "cs-CZ": "Newsletter s názvem {username} neexistuje",
         "de": "Kein Newsletter mit dem Namen {username}",
         "en": "No newsletter with the name of {username}",
@@ -3323,6 +3489,7 @@
         "ja-JP": "「{username}」という名前のメルマガは見つかりませんでした。"
     },
     "web.message.error.not_found": {
+        "ca": "No s'ha trobat",
         "cs-CZ": "Nenalezeno",
         "de": "Nicht gefunden",
         "en": "Not Found",
@@ -3343,6 +3510,7 @@
         "ja-JP": "ページが見つかりません"
     },
     "web.message.error.title": {
+        "ca": "Error",
         "cs-CZ": "Chyba",
         "de": "Fehler",
         "en": "Error",
@@ -3363,6 +3531,7 @@
         "ja-JP": "エラー"
     },
     "web.message.error.custom_domain_unavailable": {
+        "ca": "Ara mateix aquest butlletí no està disponible en aquest domini.",
         "cs-CZ": "Tento newsletter není na této doméně momentálně k dispozici.",
         "de": "Dieser Newsletter ist auf dieser Domain derzeit nicht verfügbar.",
         "en": "This newsletter is currently unavailable on this domain.",
@@ -3383,6 +3552,7 @@
         "ja-JP": "このメルマガは、現在このドメインではご利用いただけません。"
     },
     "web.modal.you_ve_successfully_upgraded_to_premium": {
+        "ca": "Ja tens la subscripció premium! Per començar, explora l'arxiu o gestiona la subscripció.",
         "cs-CZ": "Úspěšně jste upgradovali na premium! Začněte prozkoumáváním archivů nebo správou předplatného.",
         "de": "Sie haben erfolgreich auf Premium aktualisiert! Beginnen Sie mit der Erkundung der Archive oder der Verwaltung Ihres Abonnements.",
         "en": "You've successfully upgraded to premium! Get started by exploring the archives or managing your subscription.",
@@ -3403,6 +3573,7 @@
         "ja-JP": "プレミアムプランへのアップグレードが完了しました！さっそくアーカイブ記事を見るか、購読内容の管理を始めましょう。"
     },
     "web.navigation.account": {
+        "ca": "Compte",
         "cs-CZ": "Účet",
         "de": "Konto",
         "en": "Account",
@@ -3423,6 +3594,7 @@
         "ja-JP": "アカウント"
     },
     "web.navigation.archive": {
+        "ca": "Arxiu",
         "cs-CZ": "Archiv",
         "de": "Archiv",
         "en": "Archive",
@@ -3443,6 +3615,7 @@
         "ja-JP": "アーカイブ"
     },
     "web.navigation.back_to_newsletter": {
+        "ca": "Torna al butlletí",
         "cs-CZ": "Zpět na newsletter",
         "de": "Zurück zum Newsletter",
         "en": "Back to newsletter",
@@ -3463,6 +3636,7 @@
         "ja-JP": "メルマガに戻る"
     },
     "web.navigation.all": {
+        "ca": "tots:",
         "cs-CZ": "vše:",
         "de": "alle:",
         "en": "all:",
@@ -3483,6 +3657,7 @@
         "ja-JP": "すべて："
     },
     "web.navigation.back_to_email": {
+        "ca": "Torna al correu",
         "cs-CZ": "Zpět do e-mailu",
         "de": "Zurück zur E-Mail",
         "en": "Back to the email",
@@ -3503,6 +3678,7 @@
         "ja-JP": "メールに戻る"
     },
     "web.navigation.browse_full_archives": {
+        "ca": "Pots consultar",
         "cs-CZ": "Procházet",
         "de": "Durchsuchen",
         "en": "You can browse the",
@@ -3523,6 +3699,7 @@
         "ja-JP": "以下で閲覧可能です"
     },
     "web.navigation.for_this_newsletter": {
+        "ca": "d'aquest butlletí",
         "cs-CZ": "pro tento newsletter",
         "de": "für diesen Newsletter",
         "en": "for this newsletter",
@@ -3543,6 +3720,7 @@
         "ja-JP": "このメルマガの"
     },
     "web.navigation.full_archives": {
+        "ca": "l'arxiu complet",
         "cs-CZ": "kompletní archiv",
         "de": "gesamte Archiv",
         "en": "full archives",
@@ -3563,6 +3741,7 @@
         "ja-JP": "すべてのアーカイブ"
     },
     "web.navigation.go_back": {
+        "ca": "Torna enrere",
         "cs-CZ": "Zpět",
         "de": "Zurück",
         "en": "Go Back",
@@ -3583,6 +3762,7 @@
         "ja-JP": "戻る"
     },
     "web.navigation.latest": {
+        "ca": "últim:",
         "cs-CZ": "nejnovější:",
         "de": "Neueste:",
         "en": "latest:",
@@ -3603,6 +3783,7 @@
         "ja-JP": "最新："
     },
     "web.navigation.newer_archives": {
+        "ca": "Arxiu més recent",
         "cs-CZ": "Novější záznamy",
         "de": "Neuere Archiv",
         "en": "Newer archives",
@@ -3623,6 +3804,7 @@
         "ja-JP": "新しいアーカイブ"
     },
     "web.navigation.of_this_newsletter": {
+        "ca": "d'aquest butlletí",
         "cs-CZ": "tohoto newsletteru",
         "de": "dieses Newsletters",
         "en": "of this newsletter",
@@ -3643,6 +3825,7 @@
         "ja-JP": "このメルマガの"
     },
     "web.punctuation.full_stop": {
+        "ca": ".",
         "cs-CZ": ".",
         "de": ".",
         "en": ".",
@@ -3663,6 +3846,7 @@
         "ja-JP": "."
     },
     "web.navigation.older_archives": {
+        "ca": "Arxiu més antic",
         "cs-CZ": "Starší záznamy",
         "de": "Ältere Archiv",
         "en": "Older archives",
@@ -3683,6 +3867,7 @@
         "ja-JP": "古いアーカイブ"
     },
     "web.navigation.rss": {
+        "ca": "RSS",
         "cs-CZ": "RSS",
         "de": "RSS",
         "en": "RSS",
@@ -3703,6 +3888,7 @@
         "ja-JP": "RSS"
     },
     "web.navigation.sponsor": {
+        "ca": "Patrocina",
         "cs-CZ": "Podpoř",
         "de": "Sponsor",
         "en": "Sponsor",
@@ -3723,6 +3909,7 @@
         "ja-JP": "スポンサー"
     },
     "web.navigation.sponsorship_opportunities": {
+        "ca": "les oportunitats de patrocini",
         "cs-CZ": "možnosti finanční podpory",
         "de": "Sponsoring-Möglichkeiten",
         "en": "sponsorship opportunities",
@@ -3743,6 +3930,7 @@
         "ja-JP": "スポンサー募集"
     },
     "web.navigation.start_reading": {
+        "ca": "Comença a llegir",
         "cs-CZ": "Začněte číst",
         "de": "Beginnen Sie zu lesen",
         "en": "Start reading",
@@ -3763,6 +3951,7 @@
         "ja-JP": "さっそく読む"
     },
     "web.navigation.view_sponsorship_opportunities": {
+        "ca": "Mostra",
         "cs-CZ": "Zobrazit",
         "de": "Anzeigen",
         "en": "View",
@@ -3783,6 +3972,7 @@
         "ja-JP": "表示"
     },
     "web.payment.error.subscription_option_unavailable": {
+        "ca": "Aquesta opció de subscripció ja no està disponible. Contacta amb l'autor del butlletí perquè et doni un enllaç actualitzat.",
         "cs-CZ": "Tato možnost předplatného již není k dispozici. Požádejte autora newsletteru o aktuální odkaz.",
         "de": "Diese Abonnementoption ist nicht mehr verfügbar. Bitte fragen Sie den Newsletter-Autor nach einem aktuellen Link.",
         "en": "This subscription option is no longer available. Please contact the newsletter author for an updated link.",
@@ -3803,6 +3993,7 @@
         "tr": "Bu abonelik seçeneği artık kullanılamıyor. Güncel bir bağlantı için lütfen bültenin yazarıyla iletişime geçin."
     },
     "web.payment.error.form_not_available": {
+        "ca": "El formulari de pagament no està disponible.",
         "cs-CZ": "Platební formulář není k dispozici.",
         "de": "Das Zahlungsformular ist nicht verfügbar.",
         "en": "Payment form is not available.",
@@ -3823,6 +4014,7 @@
         "ja-JP": "決済フォームを表示できません。"
     },
     "web.payment.error.initialization_failed": {
+        "ca": "No s'ha pogut carregar el formulari de pagament.",
         "cs-CZ": "Nepodařilo se inicializovat platební formulář.",
         "de": "Das Zahlungsformular konnte nicht initialisiert werden.",
         "en": "Failed to initialize payment form.",
@@ -3843,6 +4035,7 @@
         "ja-JP": "決済フォームの読み込みに失敗しました。"
     },
     "web.payment.error.payment_failed": {
+        "ca": "El pagament ha fallat. Torna-ho a provar.",
         "cs-CZ": "Platba se nezdařila. Zkuste to prosím znovu.",
         "de": "Zahlung fehlgeschlagen. Bitte versuchen Sie es erneut.",
         "en": "Payment failed. Please try again.",
@@ -3863,6 +4056,7 @@
         "ja-JP": "決済に失敗しました。もう一度お試しください。"
     },
     "web.payment.error.payment_method_failed": {
+        "ca": "No s'ha pogut processar el mètode de pagament.",
         "cs-CZ": "Nepodařilo se zpracovat platební metodu.",
         "de": "Die Zahlungsmethode konnte nicht verarbeitet werden.",
         "en": "Failed to process payment method.",
@@ -3883,6 +4077,7 @@
         "ja-JP": "お支払い方法の処理に失敗しました。"
     },
     "web.payment.or_pay_with_card": {
+        "ca": "O paga amb targeta",
         "cs-CZ": "Nebo zaplaťte kartou",
         "de": "Oder mit Karte bezahlen",
         "en": "Or pay with card",
@@ -3903,6 +4098,7 @@
         "ja-JP": "またはカードで支払う"
     },
     "web.post.label.free": {
+        "ca": "Publicació gratuïta",
         "cs-CZ": "Příspěvek zadarmo",
         "de": "Kostenloser Beitrag",
         "en": "Free post",
@@ -3923,6 +4119,7 @@
         "ja-JP": "無料記事"
     },
     "web.post.label.premium": {
+        "ca": "Publicació premium",
         "cs-CZ": "Premium příspěvek",
         "de": "Premium-Beitrag",
         "en": "Premium post",
@@ -3943,6 +4140,7 @@
         "ja-JP": "プレミアム記事"
     },
     "web.search.no_results": {
+        "ca": "No s'ha trobat cap resultat per a \"{query}\"",
         "cs-CZ": "Nebyly nalezeny žádné výsledky pro „{query}“",
         "de": "Keine Ergebnisse gefunden für „{query}“",
         "en": "No results found for \"{query}\"",
@@ -3963,6 +4161,7 @@
         "ja-JP": "「{query}」に一致する結果が見つかりませんでした。"
     },
     "web.search.title": {
+        "ca": "Cerca",
         "cs-CZ": "Hledat v archivech",
         "de": "Archive durchsuchen",
         "en": "Search",
@@ -3983,6 +4182,7 @@
         "ja-JP": "検索"
     },
     "web.social.action.share": {
+        "ca": "Comparteix",
         "cs-CZ": "Sdílet",
         "de": "Teilen",
         "en": "Share",
@@ -4003,6 +4203,7 @@
         "ja-JP": "シェア"
     },
     "web.social.action.share_bluesky": {
+        "ca": "Comparteix a Bluesky",
         "cs-CZ": "Sdílej na Bluesky",
         "de": "Auf Bluesky teilen",
         "en": "Share on Bluesky",
@@ -4023,6 +4224,7 @@
         "ja-JP": "Blueskyでシェア"
     },
     "web.social.action.share_email": {
+        "ca": "Comparteix per correu electrònic",
         "cs-CZ": "Sdílej e-mailem",
         "de": "Per E-Mail teilen",
         "en": "Share via email",
@@ -4043,6 +4245,7 @@
         "ja-JP": "メールでシェア"
     },
     "web.social.action.share_facebook": {
+        "ca": "Comparteix a Facebook",
         "cs-CZ": "Sdílej na Facebook",
         "de": "Auf Facebook teilen",
         "en": "Share on Facebook",
@@ -4063,6 +4266,7 @@
         "ja-JP": "Facebookでシェア"
     },
     "web.social.action.share_hackernews": {
+        "ca": "Comparteix a Hacker News",
         "cs-CZ": "Sdílej na Hacker News",
         "de": "Auf Hacker News teilen",
         "en": "Share on Hacker News",
@@ -4083,6 +4287,7 @@
         "ja-JP": "Hacker Newsでシェア"
     },
     "web.social.action.share_linkedin": {
+        "ca": "Comparteix a LinkedIn",
         "cs-CZ": "Sdílej na LinkedIn",
         "de": "Auf LinkedIn teilen",
         "en": "Share on LinkedIn",
@@ -4103,6 +4308,7 @@
         "ja-JP": "LinkedInでシェア"
     },
     "web.social.action.share_mastodon": {
+        "ca": "Comparteix a Mastodon",
         "cs-CZ": "Sdílej na Mastodon",
         "de": "Auf Mastodon teilen",
         "en": "Share on Mastodon",
@@ -4123,6 +4329,7 @@
         "ja-JP": "Mastodonでシェア"
     },
     "web.social.action.share_reddit": {
+        "ca": "Comparteix a Reddit",
         "cs-CZ": "Sdílej na Reddit",
         "de": "Auf Reddit teilen",
         "en": "Share on Reddit",
@@ -4143,6 +4350,7 @@
         "ja-JP": "Redditでシェア"
     },
     "web.social.action.share_threads": {
+        "ca": "Comparteix a Threads",
         "cs-CZ": "Sdílej na Threads",
         "de": "Auf Threads teilen",
         "en": "Share on Threads",
@@ -4163,6 +4371,7 @@
         "ja-JP": "Threadsでシェア"
     },
     "web.social.action.share_twitter": {
+        "ca": "Comparteix a Twitter",
         "cs-CZ": "Sdílej na Twitteru",
         "de": "Auf Twitter teilen",
         "en": "Share on Twitter",
@@ -4183,6 +4392,7 @@
         "ja-JP": "Twitterでシェア"
     },
     "web.sponsorship.button.return_to_sponsorships": {
+        "ca": "Torna als patrocinis",
         "cs-CZ": "Zpět na sponzorství",
         "de": "Zurück zu den Sponsorings",
         "en": "Return to sponsorships",
@@ -4203,6 +4413,7 @@
         "tr": "Sponsorluklara dön"
     },
     "web.sponsorship.button.submit_content": {
+        "ca": "Envia el contingut",
         "cs-CZ": "Odeslat obsah",
         "de": "Inhalt einreichen",
         "en": "Submit content",
@@ -4223,6 +4434,7 @@
         "tr": "İçeriği gönder"
     },
     "web.sponsorship.button.submit_inquiry": {
+        "ca": "Envia la consulta",
         "cs-CZ": "Odeslat poptávku",
         "de": "Anfrage senden",
         "en": "Submit inquiry",
@@ -4243,6 +4455,7 @@
         "tr": "Talebi gönder"
     },
     "web.sponsorship.button.update_content": {
+        "ca": "Actualitza el contingut",
         "cs-CZ": "Aktualizovat obsah",
         "de": "Inhalt aktualisieren",
         "en": "Update content",
@@ -4263,6 +4476,7 @@
         "tr": "İçeriği güncelle"
     },
     "web.sponsorship.error.content_too_long": {
+        "ca": "El contingut supera els {max_characters} caràcters.",
         "cs-CZ": "Obsah přesahuje {max_characters} znaků.",
         "de": "Der Inhalt überschreitet {max_characters} Zeichen.",
         "en": "Content exceeds {max_characters} characters.",
@@ -4283,6 +4497,7 @@
         "tr": "İçerik {max_characters} karakteri aşıyor."
     },
     "web.sponsorship.error.html_not_allowed": {
+        "ca": "No es permet HTML en el contingut.",
         "cs-CZ": "HTML není v obsahu povoleno.",
         "de": "HTML ist im Inhalt nicht erlaubt.",
         "en": "HTML is not allowed in content.",
@@ -4303,6 +4518,7 @@
         "tr": "İçerikte HTML kullanılamaz."
     },
     "web.sponsorship.error.image_invalid_type": {
+        "ca": "La imatge ha de tenir un d'aquests formats: {extensions}.",
         "cs-CZ": "Obrázek musí být jeden z: {extensions}.",
         "de": "Das Bild muss eines der folgenden Formate haben: {extensions}.",
         "en": "Image must be one of: {extensions}.",
@@ -4323,6 +4539,7 @@
         "tr": "Görsel şunlardan biri olmalıdır: {extensions}."
     },
     "web.sponsorship.error.image_not_allowed": {
+        "ca": "Aquest tipus de patrocini no admet imatges.",
         "cs-CZ": "Obrázky nejsou pro tento typ sponzorství povoleny.",
         "de": "Bilder sind für diese Sponsoring-Art nicht erlaubt.",
         "en": "Images are not allowed for this sponsorship type.",
@@ -4343,6 +4560,7 @@
         "tr": "Bu sponsorluk türü için görsellere izin verilmiyor."
     },
     "web.sponsorship.error.image_too_large": {
+        "ca": "La imatge ha de pesar menys de {megabytes} MB.",
         "cs-CZ": "Obrázek musí být menší než {megabytes} MB.",
         "de": "Das Bild muss kleiner als {megabytes} MB sein.",
         "en": "Image must be less than {megabytes}MB.",
@@ -4363,6 +4581,7 @@
         "tr": "Görsel {megabytes} MB'den küçük olmalıdır."
     },
     "web.sponsorship.error.name_required": {
+        "ca": "El nom és obligatori.",
         "cs-CZ": "Jméno je povinné.",
         "de": "Name ist erforderlich.",
         "en": "Name is required.",
@@ -4383,6 +4602,7 @@
         "tr": "İsim gerekli."
     },
     "web.sponsorship.error.slot_unavailable": {
+        "ca": "Aquest espai ja no està disponible.",
         "cs-CZ": "Tento termín již není k dispozici.",
         "de": "Dieser Platz ist nicht mehr verfügbar.",
         "en": "This slot is no longer available.",
@@ -4403,6 +4623,7 @@
         "tr": "Bu yer artık müsait değil."
     },
     "web.sponsorship.error.url_invalid": {
+        "ca": "Introdueix un URL vàlid.",
         "cs-CZ": "Zadejte prosím platnou adresu URL.",
         "de": "Bitte geben Sie eine gültige URL ein.",
         "en": "Please enter a valid URL.",
@@ -4423,6 +4644,7 @@
         "tr": "Lütfen geçerli bir URL girin."
     },
     "web.sponsorship.hint.image": {
+        "ca": "(opcional, màx. 2 MB, jpg/png/gif/webp)",
         "cs-CZ": "(volitelné, max. 2 MB, jpg/png/gif/webp)",
         "de": "(optional, max. 2 MB, jpg/png/gif/webp)",
         "en": "(optional, max 2MB, jpg/png/gif/webp)",
@@ -4443,6 +4665,7 @@
         "tr": "(isteğe bağlı, en fazla 2 MB, jpg/png/gif/webp)"
     },
     "web.sponsorship.label.available": {
+        "ca": "Disponible",
         "cs-CZ": "K dispozici",
         "de": "Verfügbar",
         "en": "Available",
@@ -4463,6 +4686,7 @@
         "tr": "Müsait"
     },
     "web.sponsorship.label.booked": {
+        "ca": "Reservat",
         "cs-CZ": "Obsazeno",
         "de": "Gebucht",
         "en": "Booked",
@@ -4483,6 +4707,7 @@
         "tr": "Rezerve"
     },
     "web.sponsorship.label.company": {
+        "ca": "Empresa",
         "cs-CZ": "Společnost",
         "de": "Unternehmen",
         "en": "Company",
@@ -4503,6 +4728,7 @@
         "tr": "Şirket"
     },
     "web.sponsorship.label.contact_author_for_pricing": {
+        "ca": "Contacta amb l'autor per saber-ne el preu",
         "cs-CZ": "Cenu zjistíte u autora",
         "de": "Preis auf Anfrage beim Autor",
         "en": "Contact author for pricing",
@@ -4523,6 +4749,7 @@
         "tr": "Fiyat için yazarla iletişime geçin"
     },
     "web.sponsorship.label.content": {
+        "ca": "Contingut",
         "cs-CZ": "Obsah",
         "de": "Inhalt",
         "en": "Content",
@@ -4543,6 +4770,7 @@
         "tr": "İçerik"
     },
     "web.sponsorship.label.cta_url": {
+        "ca": "URL de la crida a l'acció",
         "cs-CZ": "Adresa URL výzvy k akci",
         "de": "CTA-URL",
         "en": "CTA URL",
@@ -4563,6 +4791,7 @@
         "tr": "CTA URL'si"
     },
     "web.sponsorship.label.current_image": {
+        "ca": "Imatge actual del patrocini",
         "cs-CZ": "Aktuální obrázek sponzorství",
         "de": "Aktuelles Sponsoring-Bild",
         "en": "Current sponsorship image",
@@ -4583,6 +4812,7 @@
         "tr": "Mevcut sponsorluk görseli"
     },
     "web.sponsorship.label.image": {
+        "ca": "Imatge",
         "cs-CZ": "Obrázek",
         "de": "Bild",
         "en": "Image",
@@ -4603,6 +4833,7 @@
         "tr": "Görsel"
     },
     "web.sponsorship.label.max_characters": {
+        "ca": "(màx. {count} caràcters)",
         "cs-CZ": "(max. {count} znaků)",
         "de": "(max. {count} Zeichen)",
         "en": "(max {count} characters)",
@@ -4623,6 +4854,7 @@
         "tr": "(en fazla {count} karakter)"
     },
     "web.sponsorship.label.message": {
+        "ca": "Missatge",
         "cs-CZ": "Zpráva",
         "de": "Nachricht",
         "en": "Message",
@@ -4643,6 +4875,7 @@
         "tr": "Mesaj"
     },
     "web.sponsorship.label.name": {
+        "ca": "Nom",
         "cs-CZ": "Jméno",
         "de": "Name",
         "en": "Name",
@@ -4663,6 +4896,7 @@
         "tr": "İsim"
     },
     "web.sponsorship.label.one_slot_available": {
+        "ca": "1 espai disponible",
         "cs-CZ": "1 volný termín",
         "de": "1 Platz verfügbar",
         "en": "1 slot available",
@@ -4683,6 +4917,7 @@
         "tr": "1 yer müsait"
     },
     "web.sponsorship.label.optional": {
+        "ca": "(opcional)",
         "cs-CZ": "(nepovinné)",
         "de": "(optional)",
         "en": "(optional)",
@@ -4703,6 +4938,7 @@
         "tr": "(isteğe bağlı)"
     },
     "web.sponsorship.label.remove_image": {
+        "ca": "Elimina la imatge",
         "cs-CZ": "Odebrat obrázek",
         "de": "Bild entfernen",
         "en": "Remove image",
@@ -4723,6 +4959,7 @@
         "tr": "Görseli kaldır"
     },
     "web.sponsorship.label.required": {
+        "ca": "(obligatori)",
         "cs-CZ": "(povinné)",
         "de": "(erforderlich)",
         "en": "(required)",
@@ -4743,6 +4980,7 @@
         "tr": "(gerekli)"
     },
     "web.sponsorship.label.slots_available": {
+        "ca": "{count} espais disponibles",
         "cs-CZ": "{count} volných termínů",
         "de": "{count} Plätze verfügbar",
         "en": "{count} slots available",
@@ -4763,6 +5001,7 @@
         "tr": "{count} yer müsait"
     },
     "web.sponsorship.message.author_notified": {
+        "ca": "Hem avisat l'autor, que es posarà en contacte amb tu.",
         "cs-CZ": "Autor byl informován a ozve se vám.",
         "de": "Der Autor wurde benachrichtigt und wird sich bei Ihnen melden.",
         "en": "The author has been notified and will get back to you.",
@@ -4783,6 +5022,7 @@
         "tr": "Yazar bilgilendirildi ve sizinle iletişime geçecek."
     },
     "web.sponsorship.message.author_will_review": {
+        "ca": "L'autor revisarà el contingut i es posarà en contacte amb tu.",
         "cs-CZ": "Autor váš obsah zkontroluje a ozve se vám.",
         "de": "Der Autor wird Ihren Inhalt prüfen und sich bei Ihnen melden.",
         "en": "The author will review your content and get back to you.",
@@ -4803,6 +5043,7 @@
         "tr": "Yazar içeriğinizi inceleyip sizinle iletişime geçecek."
     },
     "web.sponsorship.message.can_update_until_approved": {
+        "ca": "Pots actualitzar el contingut fins que s'aprovi.",
         "cs-CZ": "Obsah můžete upravovat, dokud nebude schválen.",
         "de": "Sie können Ihren Inhalt bis zur Genehmigung aktualisieren.",
         "en": "You can update your content until it's approved.",
@@ -4823,6 +5064,7 @@
         "tr": "Onaylanana kadar içeriğinizi güncelleyebilirsiniz."
     },
     "web.sponsorship.message.content_approved": {
+        "ca": "S'ha aprovat el teu contingut!",
         "cs-CZ": "Váš obsah byl schválen!",
         "de": "Ihr Inhalt wurde genehmigt!",
         "en": "Your content has been approved!",
@@ -4843,6 +5085,7 @@
         "tr": "İçeriğiniz onaylandı!"
     },
     "web.sponsorship.message.content_needs_revision": {
+        "ca": "Cal revisar el teu contingut",
         "cs-CZ": "Váš obsah vyžaduje úpravy",
         "de": "Ihr Inhalt muss überarbeitet werden",
         "en": "Your content needs revision",
@@ -4863,6 +5106,7 @@
         "tr": "İçeriğinizin düzeltilmesi gerekiyor"
     },
     "web.sponsorship.message.content_pending": {
+        "ca": "Contingut pendent de revisió",
         "cs-CZ": "Obsah čeká na kontrolu",
         "de": "Inhalt wird geprüft",
         "en": "Content pending review",
@@ -4883,6 +5127,7 @@
         "tr": "İçerik inceleme bekliyor"
     },
     "web.sponsorship.message.content_submitted": {
+        "ca": "El contingut s'ha enviat correctament!",
         "cs-CZ": "Obsah byl úspěšně odeslán!",
         "de": "Inhalt erfolgreich eingereicht!",
         "en": "Content submitted successfully!",
@@ -4903,6 +5148,7 @@
         "tr": "İçerik başarıyla gönderildi!"
     },
     "web.sponsorship.message.content_will_appear": {
+        "ca": "El teu patrocini apareixerà el {date}.",
         "cs-CZ": "Vaše sponzorství se zobrazí {date}.",
         "de": "Ihr Sponsoring erscheint am {date}.",
         "en": "Your sponsorship will appear on {date}.",
@@ -4923,6 +5169,7 @@
         "tr": "Sponsorluğunuz {date} tarihinde yayınlanacak."
     },
     "web.sponsorship.message.fix_errors": {
+        "ca": "Corregeix els errors següents:",
         "cs-CZ": "Opravte prosím následující chyby:",
         "de": "Bitte beheben Sie die folgenden Fehler:",
         "en": "Please fix the following errors:",
@@ -4943,6 +5190,7 @@
         "tr": "Lütfen aşağıdaki hataları düzeltin:"
     },
     "web.sponsorship.message.inquiry_submitted": {
+        "ca": "Consulta enviada!",
         "cs-CZ": "Poptávka odeslána!",
         "de": "Anfrage gesendet!",
         "en": "Inquiry submitted!",
@@ -4963,6 +5211,7 @@
         "tr": "Talep gönderildi!"
     },
     "web.sponsorship.message.no_slots": {
+        "ca": "Ara mateix no hi ha espais de patrocini disponibles. Torna més endavant!",
         "cs-CZ": "Momentálně nejsou k dispozici žádné termíny sponzorství. Zkuste to později!",
         "de": "Derzeit sind keine Sponsoring-Plätze verfügbar. Schauen Sie später wieder vorbei!",
         "en": "There are no sponsorship slots available right now. Check back later!",
@@ -4983,6 +5232,7 @@
         "tr": "Şu anda müsait sponsorluk yeri yok. Daha sonra tekrar kontrol edin!"
     },
     "web.sponsorship.message.not_accepting": {
+        "ca": "Ara mateix aquest butlletí no accepta patrocinis.",
         "cs-CZ": "Tento newsletter momentálně nepřijímá sponzorství.",
         "de": "Dieser Newsletter nimmt derzeit keine Sponsorings an.",
         "en": "This newsletter is not accepting sponsorships at this time.",
@@ -5003,6 +5253,7 @@
         "tr": "Bu bülten şu anda sponsorluk kabul etmiyor."
     },
     "web.sponsorship.message.purchase_successful": {
+        "ca": "Gràcies per la compra! Aviat rebràs un correu amb més informació, i l'autor es posarà en contacte amb tu per parlar de la creativitat.",
         "cs-CZ": "Děkujeme za váš nákup! Brzy obdržíte e-mail s dalšími informacemi a autor vás kontaktuje ohledně kreativy.",
         "de": "Vielen Dank für Ihren Kauf! Sie erhalten in Kürze eine E-Mail mit weiteren Informationen, und der Autor wird sich wegen der Gestaltung bei Ihnen melden.",
         "en": "Thank you for your purchase! You will receive an email with more information shortly, and the author will be in touch with you to discuss creative.",
@@ -5023,6 +5274,7 @@
         "tr": "Satın alımınız için teşekkürler! Kısa süre içinde daha fazla bilgi içeren bir e-posta alacaksınız ve yazar kreatif hakkında sizinle iletişime geçecek."
     },
     "web.sponsorship.placeholder.company": {
+        "ca": "La teva empresa",
         "cs-CZ": "Vaše společnost",
         "de": "Ihr Unternehmen",
         "en": "Your company",
@@ -5043,6 +5295,7 @@
         "tr": "Şirketiniz"
     },
     "web.sponsorship.placeholder.content": {
+        "ca": "Introdueix el contingut del patrocini...",
         "cs-CZ": "Zadejte obsah svého sponzorství...",
         "de": "Geben Sie Ihren Sponsoring-Inhalt ein...",
         "en": "Enter your sponsorship content...",
@@ -5063,6 +5316,7 @@
         "tr": "Sponsorluk içeriğinizi girin..."
     },
     "web.sponsorship.placeholder.inquiry_message": {
+        "ca": "Explica a l'autor per què t'interessa el patrocini...",
         "cs-CZ": "Řekněte autorovi o svém zájmu o sponzorství...",
         "de": "Erzählen Sie dem Autor von Ihrem Sponsoring-Interesse...",
         "en": "Tell the author about your sponsorship interest...",
@@ -5083,6 +5337,7 @@
         "tr": "Yazara sponsorluk ilginizden bahsedin..."
     },
     "web.sponsorship.requirement.deadline": {
+        "ca": "Data límit: {date}",
         "cs-CZ": "Uzávěrka: {date}",
         "de": "Frist: {date}",
         "en": "Deadline: {date}",
@@ -5103,6 +5358,7 @@
         "tr": "Son tarih: {date}"
     },
     "web.sponsorship.requirement.html_allowed": {
+        "ca": "Es permet HTML",
         "cs-CZ": "HTML povoleno",
         "de": "HTML erlaubt",
         "en": "HTML allowed",
@@ -5123,6 +5379,7 @@
         "tr": "HTML kullanılabilir"
     },
     "web.sponsorship.requirement.image_allowed": {
+        "ca": "Es permet una imatge",
         "cs-CZ": "Obrázek povolen",
         "de": "Bild erlaubt",
         "en": "Image allowed",
@@ -5143,6 +5400,7 @@
         "tr": "Görsel kullanılabilir"
     },
     "web.sponsorship.requirement.max_characters": {
+        "ca": "Màxim {count} caràcters",
         "cs-CZ": "Maximálně {count} znaků",
         "de": "Maximal {count} Zeichen",
         "en": "Maximum {count} characters",
@@ -5163,6 +5421,7 @@
         "tr": "En fazla {count} karakter"
     },
     "web.sponsorship.requirement.no_images": {
+        "ca": "Sense imatges",
         "cs-CZ": "Bez obrázků",
         "de": "Keine Bilder",
         "en": "No images",
@@ -5183,6 +5442,7 @@
         "tr": "Görsel yok"
     },
     "web.sponsorship.requirement.plain_text_only": {
+        "ca": "Només text sense format (sense HTML)",
         "cs-CZ": "Pouze prostý text (bez HTML)",
         "de": "Nur reiner Text (kein HTML)",
         "en": "Plain text only (no HTML)",
@@ -5203,6 +5463,7 @@
         "tr": "Yalnızca düz metin (HTML yok)"
     },
     "web.sponsorship.stat.click_rate": {
+        "ca": "Percentatge de clics",
         "cs-CZ": "Míra prokliku",
         "de": "Klickrate",
         "en": "Click rate",
@@ -5223,6 +5484,7 @@
         "tr": "Tıklama oranı"
     },
     "web.sponsorship.stat.open_rate": {
+        "ca": "Percentatge d'obertura",
         "cs-CZ": "Míra otevření",
         "de": "Öffnungsrate",
         "en": "Open rate",
@@ -5243,6 +5505,7 @@
         "tr": "Açılma oranı"
     },
     "web.sponsorship.stat.retention": {
+        "ca": "Retenció anual",
         "cs-CZ": "Roční udržení",
         "de": "Jährliche Bindung",
         "en": "Annual retention",
@@ -5263,6 +5526,7 @@
         "tr": "Yıllık elde tutma"
     },
     "web.sponsorship.stat.rss_subscribers": {
+        "ca": "Subscriptors per RSS",
         "cs-CZ": "Odběratelé RSS",
         "de": "RSS-Abonnenten",
         "en": "RSS subscribers",
@@ -5283,6 +5547,7 @@
         "tr": "RSS aboneleri"
     },
     "web.sponsorship.stat.subscribers": {
+        "ca": "Subscriptors",
         "cs-CZ": "Odběratelé",
         "de": "Abonnenten",
         "en": "Subscribers",
@@ -5303,6 +5568,7 @@
         "tr": "Aboneler"
     },
     "web.sponsorship.title.about_this_sponsorship": {
+        "ca": "Sobre aquest patrocini",
         "cs-CZ": "O tomto sponzorství",
         "de": "Über dieses Sponsoring",
         "en": "About this sponsorship",
@@ -5323,6 +5589,7 @@
         "tr": "Bu sponsorluk hakkında"
     },
     "web.sponsorship.title.content_requirements": {
+        "ca": "Requisits del contingut",
         "cs-CZ": "Požadavky na obsah",
         "de": "Anforderungen an den Inhalt",
         "en": "Content requirements",
@@ -5343,6 +5610,7 @@
         "tr": "İçerik gereksinimleri"
     },
     "web.sponsorship.title.inquire": {
+        "ca": "Consulta sobre el patrocini",
         "cs-CZ": "Poptávka sponzorství",
         "de": "Sponsoring anfragen",
         "en": "Inquire about sponsoring",
@@ -5363,6 +5631,7 @@
         "tr": "Sponsorluk hakkında bilgi alın"
     },
     "web.sponsorship.title.purchase_successful": {
+        "ca": "Compra feta!",
         "cs-CZ": "Nákup proběhl úspěšně!",
         "de": "Kauf erfolgreich!",
         "en": "Purchase successful!",
@@ -5383,6 +5652,7 @@
         "tr": "Satın alma başarılı!"
     },
     "web.sponsorship.title.sponsor": {
+        "ca": "Patrocina {newsletter}!",
         "cs-CZ": "Sponzorujte {newsletter}!",
         "de": "Sponsern Sie {newsletter}!",
         "en": "Sponsor {newsletter}!",
@@ -5403,6 +5673,7 @@
         "tr": "{newsletter} bültenine sponsor olun!"
     },
     "web.sponsorship.title.submit_content": {
+        "ca": "Envia el contingut del patrocini",
         "cs-CZ": "Odešlete obsah svého sponzorství",
         "de": "Reichen Sie Ihren Sponsoring-Inhalt ein",
         "en": "Submit your sponsorship content",
@@ -5423,6 +5694,7 @@
         "tr": "Sponsorluk içeriğinizi gönderin"
     },
     "web.subscription.action.email_confirmed": {
+        "ca": "Ja he confirmat l'adreça!",
         "cs-CZ": "Mám potvrzený e-mail!",
         "de": "Ich habe meine E-Mail bestätigt!",
         "en": "I confirmed my email!",
@@ -5443,6 +5715,7 @@
         "ja-JP": "メールアドレスを確認しました！"
     },
     "web.subscription.action.manage": {
+        "ca": "Gestiona la subscripció",
         "cs-CZ": "Nastavit předplatné",
         "de": "Abonnement verwalten",
         "en": "Manage subscription",
@@ -5463,6 +5736,7 @@
         "ja-JP": "購読の管理"
     },
     "web.subscription.title.update_subscription": {
+        "ca": "Actualitza la teva subscripció a {{ newsletter.name }}",
         "cs-CZ": "Aktualizujte své předplatné {{ newsletter.name }}",
         "nl-NL": "Werk je abonnement op {{ newsletter.name }} bij",
         "en": "Update your subscription to {{ newsletter.name }}",
@@ -5483,6 +5757,7 @@
         "sv-SE": "Uppdatera din prenumeration på {{ newsletter.name }}"
     },
     "web.subscription.action.resend_confirmation_email": {
+        "ca": "Torna a enviar el correu de confirmació",
         "cs-CZ": "Znovu odeslat potvrzovací e-mail",
         "de": "Bestätigungs-E-Mail erneut senden",
         "en": "Resend confirmation email",
@@ -5503,6 +5778,7 @@
         "ja-JP": "確認メールを再送信"
     },
     "web.subscription.action.send_sign_in_link": {
+        "ca": "Envia l'enllaç d'inici de sessió",
         "cs-CZ": "Odeslat přihlašovací odkaz",
         "de": "Anmeldelink senden",
         "en": "Send sign-in link",
@@ -5523,6 +5799,7 @@
         "ja-JP": "サインインリンクを送信"
     },
     "web.subscription.action.sending_sign_in_link": {
+        "ca": "S'està enviant l'enllaç d'inici de sessió...",
         "cs-CZ": "Odesílám přihlašovací odkaz...",
         "de": "Anmeldelink wird gesendet...",
         "en": "Sending sign-in link...",
@@ -5543,6 +5820,7 @@
         "ja-JP": "サインインリンクを送信中..."
     },
     "web.subscription.action.subscribe_free_trial": {
+        "ca": "Subscriu-t'hi i comença una prova gratuïta",
         "cs-CZ": "Přihlas se a začni zkušební verzi zdarma",
         "de": "Abonnieren und kostenlos testen",
         "en": "Subscribe and start a free trial",
@@ -5563,6 +5841,7 @@
         "ja-JP": "無料トライアルを開始"
     },
     "web.subscription.action.subscribe_free_trial_days": {
+        "ca": "Subscriu-t'hi i comença una prova gratuïta de {{ newsletter.paid_subscription_free_trial_duration }} dies",
         "cs-CZ": "Přihlas se a začni {{ newsletter.paid_subscription_free_trial_duration }} dní zdarma",
         "de": "Abonnieren und starten Sie eine kostenlose Testphase von {{ newsletter.paid_subscription_free_trial_duration }} Tagen",
         "en": "Subscribe and start a free trial for {{ newsletter.paid_subscription_free_trial_duration }} days",
@@ -5583,6 +5862,7 @@
         "ja-JP": "{{ newsletter.paid_subscription_free_trial_duration }}日間の無料トライアルを開始"
     },
     "web.subscription.action.verify_and_subscribe": {
+        "ca": "Verifica i subscriu-m'hi",
         "cs-CZ": "Ověřit a přihlásit se",
         "de": "Überprüfen und abonnieren",
         "en": "Verify and Subscribe",
@@ -5603,6 +5883,7 @@
         "ja-JP": "確認して購読する"
     },
     "web.subscription.action.verify_subscription": {
+        "ca": "Verifica la subscripció",
         "cs-CZ": "Ověřit předplatné",
         "de": "Abonnement bestätigen",
         "en": "Verify Your Subscription",
@@ -5623,6 +5904,7 @@
         "ja-JP": "購読を確認する"
     },
     "web.subscription.error.already_subscribed": {
+        "ca": "L'adreça electrònica {email_address} ja està subscrita a {newsletter}.",
         "cs-CZ": "E-mailová adresa {email_address} je již přihlášena k odběru {newsletter}.",
         "de": "Die E-Mail-Adresse {email_address} ist bereits für {newsletter} angemeldet.",
         "en": "The email address {email_address} is already subscribed to {newsletter}.",
@@ -5643,6 +5925,7 @@
         "ja-JP": "メールアドレス {email_address} は、すでに {newsletter} に登録されています。"
     },
     "web.subscription.error.blocked": {
+        "ca": "Ara mateix no es pot subscriure {email_address}.",
         "cs-CZ": "Nelze se přihlásit {email_address} v tuto chvíli.",
         "de": "Abonnement für {email_address} ist derzeit nicht möglich.",
         "en": "Unable to subscribe {email_address} at this time.",
@@ -5663,6 +5946,7 @@
         "ja-JP": "現在、{email_address} を登録できません。時間をおいてもう一度お試しください。"
     },
     "web.subscription.error.captcha_failed": {
+        "ca": "La verificació CAPTCHA ha fallat. Torna-ho a provar.",
         "cs-CZ": "Ověření CAPTCHA selhalo. Prosím zkuste to znovu.",
         "de": "CAPTCHA-Verifizierung fehlgeschlagen. Bitte versuchen Sie es erneut.",
         "en": "CAPTCHA verification failed. Please try again.",
@@ -5683,6 +5967,7 @@
         "ja-JP": "セキュリティ認証に失敗しました。もう一度お試しください。"
     },
     "web.subscription.error.captcha_unavailable": {
+        "ca": "No hem pogut carregar la verificació. Desactiva els bloquejadors de rastreig o de privadesa en aquesta pàgina i torna-la a carregar.",
         "cs-CZ": "Nepodařilo se nám načíst ověřovací výzvu. Zakažte prosím veškeré sledovací nebo ochranné blokátory pro tuto stránku a obnovte ji.",
         "de": "Wir konnten die Verifizierungsaufgabe nicht laden. Bitte deaktivieren Sie alle Tracking- oder Datenschutz-Blocker für diese Seite und laden Sie sie neu.",
         "en": "We couldn't load the verification challenge. Please disable any tracking or privacy blockers for this page and reload.",
@@ -5703,6 +5988,7 @@
         "ja-JP": "確認用の認証画面を読み込めませんでした。このページのトラッキングまたはプライバシーブロッカーを無効にして、ページを再読み込みしてください。"
     },
     "web.subscription.error.cookie_email_mismatch": {
+        "ca": "Fa poc t'has subscrit amb una altra adreça electrònica. Espera uns minuts i torna-ho a provar.",
         "cs-CZ": "Nedávno jste se přihlásili pomocí jiné e-mailové adresy. Počkejte prosím několik minut a zkuste to znovu.",
         "de": "Sie haben sich kürzlich mit einer anderen E-Mail-Adresse angemeldet. Bitte warten Sie einige Minuten und versuchen Sie es erneut.",
         "en": "You've subscribed using another email address recently. Please wait a few minutes and try again.",
@@ -5723,6 +6009,7 @@
         "ja-JP": "最近別のメールアドレスで購読されました。数分待ってからやり直してください。"
     },
     "web.subscription.error.email_already_exists": {
+        "ca": "Aquesta adreça electrònica ja està subscrita a aquest butlletí.",
         "cs-CZ": "Tato e-mailová adresa je již přihlášena k odběru tohoto newsletteru.",
         "de": "Diese E-Mail-Adresse ist bereits für diesen Newsletter angemeldet.",
         "en": "That email address is already subscribed to this newsletter.",
@@ -5746,6 +6033,7 @@
         "tr": "Bu e-posta adresi bu bültene zaten abone."
     },
     "web.subscription.error.email_change_limit_reached": {
+        "ca": "Aquesta adreça electrònica s'ha canviat massa vegades. Contacta amb l'autor del butlletí perquè t'ajudi.",
         "cs-CZ": "Tato e-mailová adresa byla změněna příliš mnohokrát. Požádejte o pomoc autora newsletteru.",
         "de": "Diese E-Mail-Adresse wurde zu oft geändert. Bitte wenden Sie sich an den Autor des Newsletters.",
         "en": "This email address has been changed too many times. Please contact the newsletter author for help.",
@@ -5769,6 +6057,7 @@
         "tr": "Bu e-posta adresi çok fazla kez değiştirildi. Yardım için bültenin yazarıyla iletişime geçin."
     },
     "web.subscription.error.invalid_email": {
+        "ca": "L'adreça electrònica {email_address} no és vàlida.",
         "cs-CZ": "E-mailová adresa {email_address} není platná.",
         "de": "Die E-Mail-Adresse {email_address} ist nicht gültig.",
         "en": "The email address {email_address} is not valid.",
@@ -5789,6 +6078,7 @@
         "ja-JP": "メールアドレス {email_address} の形式が正しくありません。"
     },
     "web.subscription.error.no_subscriber": {
+        "ca": "No s'ha trobat cap subscripció amb aquesta adreça electrònica.",
         "cs-CZ": "Pro tuto e-mailovou adresu nebylo nalezeno žádné předplatné.",
         "de": "Kein Abonnement für diese E-Mail-Adresse gefunden.",
         "en": "No subscription found for this email address.",
@@ -5809,6 +6099,7 @@
         "ja-JP": "このメールアドレスは登録されていません。"
     },
     "web.subscription.error.suppressed": {
+        "ca": "L'adreça electrònica {email_address} no es pot subscriure a {newsletter}.",
         "cs-CZ": "E-mailová adresa {email_address} nemůže být přihlášena k odběru {newsletter}.",
         "de": "Die E-Mail-Adresse {email_address} kann nicht für {newsletter} angemeldet werden.",
         "en": "The email address {email_address} cannot be subscribed to {newsletter}.",
@@ -5829,6 +6120,7 @@
         "ja-JP": "メールアドレス {email_address} は、{newsletter} に登録できません。"
     },
     "web.subscription.error.title": {
+        "ca": "Error de subscripció",
         "cs-CZ": "Chyba předplatného",
         "de": "Abonnementfehler",
         "en": "Subscription Error",
@@ -5849,6 +6141,7 @@
         "ja-JP": "登録エラー"
     },
     "web.subscription.error.unable_to_process": {
+        "ca": "Ara mateix no podem processar la teva subscripció. Contacta directament amb l'autor del butlletí.",
         "cs-CZ": "V tuto chvíli nemůžeme zpracovat vaše předplatné. Kontaktujte prosím přímo autora newsletteru.",
         "de": "Wir können Ihr Abonnement derzeit nicht bearbeiten. Bitte kontaktieren Sie den Newsletter-Autor direkt.",
         "en": "We're unable to process your subscription at this time. Please contact the newsletter author directly.",
@@ -5869,6 +6162,7 @@
         "ja-JP": "現在、購読手続きを処理できません。お手数ですが、メルマガの運営者に直接お問い合わせください。"
     },
     "web.subscription.error.unable_to_send_sign_in_link": {
+        "ca": "Ara mateix no podem enviar l'enllaç d'inici de sessió. Si creus que és un error, contacta amb l'equip d'assistència.",
         "cs-CZ": "V tuto chvíli vám nemůžeme poslat přihlašovací odkaz. Pokud si myslíte, že jde o chybu, kontaktujte podporu.",
         "de": "Wir können Ihnen derzeit keinen Anmeldelink senden. Bitte kontaktieren Sie den Support, wenn Sie glauben, dass es sich um einen Fehler handelt.",
         "en": "We're unable to send a sign-in link at this time. Please contact support if you believe this is an error.",
@@ -5889,6 +6183,7 @@
         "ja-JP": "現在、サインインリンクを送信できません。お手数ですが、問題が解決しない場合はサポートまでお問い合わせください。"
     },
     "web.subscription.label.gift_ends_on": {
+        "ca": "El regal s'acaba el",
         "cs-CZ": "Dárek končí",
         "de": "Geschenk endet am",
         "en": "Gift ends",
@@ -5909,6 +6204,7 @@
         "ja-JP": "ギフト終了"
     },
     "web.subscription.label.gift_message": {
+        "ca": "Missatge del regal",
         "cs-CZ": "Vzkaz k dárku",
         "de": "Geschenknachricht",
         "en": "Gift message",
@@ -5929,6 +6225,7 @@
         "ja-JP": "ギフトメッセージ"
     },
     "web.subscription.label.gifted_by": {
+        "ca": "Regal de",
         "cs-CZ": "Darováno od",
         "de": "Verschenkt von",
         "en": "Gifted by",
@@ -5949,6 +6246,7 @@
         "ja-JP": "贈り主："
     },
     "web.subscription.label.unsubscribed_on": {
+        "ca": "Data de baixa",
         "cs-CZ": "Odhlášen",
         "de": "Abgemeldet am",
         "en": "Unsubscribed on",
@@ -5969,6 +6267,7 @@
         "ja-JP": "配信停止日："
     },
     "web.subscription.label.upgrade_subscription": {
+        "ca": "Millora la subscripció",
         "cs-CZ": "Upgradujte své předplatné",
         "de": "Abonnement upgraden",
         "en": "Upgrade your subscription",
@@ -5989,6 +6288,7 @@
         "ja-JP": "購読をアップグレード"
     },
     "web.subscription.label.your_gift_subscription": {
+        "ca": "La teva subscripció de regal",
         "cs-CZ": "Vaše dárkové předplatné",
         "de": "Ihr Geschenkabonnement",
         "en": "Your gift subscription",
@@ -6009,6 +6309,7 @@
         "ja-JP": "プレゼントされたギフト購読"
     },
     "web.subscription.label.your_preferences": {
+        "ca": "Les teves preferències",
         "cs-CZ": "Tvé nastavení",
         "de": "Ihre Einstellungen",
         "en": "Your preferences",
@@ -6029,6 +6330,7 @@
         "ja-JP": "設定"
     },
     "web.subscription.label.your_premium_subscription": {
+        "ca": "La teva subscripció premium",
         "cs-CZ": "Vaše prémiové předplatné",
         "de": "Ihr Premium-Abonnement",
         "en": "Your premium subscription",
@@ -6049,6 +6351,7 @@
         "ja-JP": "ご利用中のプレミアム購読"
     },
     "web.subscription.label.your_referral_link": {
+        "ca": "El teu enllaç de recomanació:",
         "cs-CZ": "Váš doporučovací odkaz:",
         "de": "Ihr Empfehlungslink:",
         "en": "Your referral link:",
@@ -6069,6 +6372,7 @@
         "ja-JP": "あなたの紹介リンク："
     },
     "web.subscription.label.your_subscription": {
+        "ca": "La teva subscripció",
         "cs-CZ": "Tvé předplatné",
         "de": "Ihr Abonnement",
         "en": "Your subscription",
@@ -6089,6 +6393,7 @@
         "ja-JP": "あなたの購読"
     },
     "web.subscription.message.almost_there": {
+        "ca": "Ja gairebé hi ets...",
         "cs-CZ": "Téměř hotovo...",
         "de": "Fast geschafft...",
         "en": "Almost there...",
@@ -6109,6 +6414,7 @@
         "ja-JP": "もうすぐ完了です..."
     },
     "web.subscription.message.already_paid_subscriber": {
+        "ca": "Ja tens una subscripció de pagament? Fes clic aquí per iniciar la sessió.",
         "cs-CZ": "Už jsi placený předplatitel? Klikni sem pro přihlášení.",
         "de": "Schon ein zahlender Abonnent? Klicken Sie hier, um sich anzumelden.",
         "en": "Already a paid subscriber? Click here to log in.",
@@ -6129,6 +6435,7 @@
         "ja-JP": "すでに有料購読を契約中ですか？ ここをクリックしてログインしてください。"
     },
     "web.subscription.message.archive_auth_check_email": {
+        "ca": "Mira el correu per continuar",
         "cs-CZ": "Pokračujte zkontrolováním e-mailu",
         "de": "Prüfen Sie Ihre E-Mails, um fortzufahren",
         "en": "Check your email to continue",
@@ -6149,6 +6456,7 @@
         "ja-JP": "続行するにはメールを確認してください"
     },
     "web.subscription.message.archive_auth_send_link": {
+        "ca": "Envia'm un enllaç d'inici de sessió",
         "cs-CZ": "Pošlete mi přihlašovací odkaz",
         "de": "Senden Sie mir einen Anmeldelink",
         "en": "Send me a sign-in link",
@@ -6169,6 +6477,7 @@
         "ja-JP": "サインインリンクを送信"
     },
     "web.subscription.message.archive_auth_sign_in_required": {
+        "ca": "Aquest enllaç de l'arxiu és només per a subscriptors. Per accedir-hi, enviarem un enllaç d'inici de sessió a {{ requested_email_address }}.",
         "cs-CZ": "Toto je archivní odkaz pouze pro odběratele. Pro přístup vám zašleme přihlašovací odkaz na {{ requested_email_address }}.",
         "de": "Dies ist ein Archivlink nur für Abonnenten. Um darauf zuzugreifen, senden wir Ihnen einen Anmeldelink an {{ requested_email_address }}.",
         "en": "This is a subscriber-only archive link. To access it, we'll send a sign-in link to {{ requested_email_address }}.",
@@ -6189,6 +6498,7 @@
         "ja-JP": "こちらは登録者限定のアーカイブページです。アクセスするには、{{ requested_email_address }} 宛てにサインインリンクを送信します。"
     },
     "web.subscription.message.archive_auth_sign_in_required_title": {
+        "ca": "Inicia la sessió per continuar",
         "cs-CZ": "Pro pokračování se přihlaste",
         "de": "Melden Sie sich an, um fortzufahren",
         "en": "Sign in to continue",
@@ -6209,6 +6519,7 @@
         "ja-JP": "続行するにはサインインしてください"
     },
     "web.subscription.message.archive_auth_open_email": {
+        "ca": "Obre el correu i segueix l'enllaç per acabar d'iniciar la sessió i tornar aquí.",
         "cs-CZ": "Otevřete tento e-mail, klikněte na odkaz a dokončete přihlášení, abyste se sem vrátili.",
         "de": "Öffnen Sie diese E-Mail und folgen Sie dem Link, um die Anmeldung abzuschließen und hierher zurückzukehren.",
         "en": "Open that email and follow the link to finish signing in and return here.",
@@ -6229,6 +6540,7 @@
         "ja-JP": "届いたメールを開き、記載されているリンクからサインインを完了し、この画面に戻ってください。"
     },
     "web.subscription.message.archive_auth_sent_link": {
+        "ca": "Hem enviat un enllaç d'inici de sessió a {{ requested_email_address }} perquè puguis accedir a aquest enllaç de l'arxiu, que és només per a subscriptors.",
         "cs-CZ": "Poslali jsme přihlašovací odkaz na adresu {{ requested_email_address }}, abyste měli přístup k tomuto odkazu do archivu jen pro odběratele.",
         "de": "Wir haben einen Anmeldelink an {{ requested_email_address }} gesendet, damit Sie auf diesen nur für Abonnenten bestimmten Archivlink zugreifen können.",
         "en": "We sent a sign-in link to {{ requested_email_address }} so you can access this subscriber-only archive link.",
@@ -6249,6 +6561,7 @@
         "ja-JP": "登録者限定のアーカイブページにアクセスできるよう、{{ requested_email_address }} 宛てにサインインリンクを送信しました。"
     },
     "web.subscription.message.archive_auth_signed_in_mismatch": {
+        "ca": "Ara mateix tens la sessió iniciada com a {{ signed_in_email_address }}, de manera que cal confirmar aquest enllaç des de {{ requested_email_address }}.",
         "cs-CZ": "Momentálně jste přihlášeni jako {{ signed_in_email_address }}, takže tento odkaz je potřeba potvrdit z adresy {{ requested_email_address }}.",
         "de": "Sie sind derzeit als {{ signed_in_email_address }} angemeldet, daher muss dieser Link stattdessen von {{ requested_email_address }} bestätigt werden.",
         "en": "You're currently signed in as {{ signed_in_email_address }}, so this link needs to be confirmed from {{ requested_email_address }} instead.",
@@ -6269,6 +6582,7 @@
         "ja-JP": "現在 {{ signed_in_email_address }} としてサインインしているため、このリンクを開くには {{ requested_email_address }} での確認が必要です。"
     },
     "web.subscription.message.archive_auth_verify_identity": {
+        "ca": "Completa la verificació d'aquí sota i t'enviarem un enllaç d'inici de sessió.",
         "cs-CZ": "Dokončete prosím ověření níže a my vám pošleme přihlašovací odkaz.",
         "de": "Bitte schließen Sie die Verifizierung unten ab, dann senden wir Ihnen einen Anmeldelink.",
         "en": "Please complete the verification below and we'll send you a sign-in link.",
@@ -6289,6 +6603,7 @@
         "ja-JP": "下記の認証を完了してください。サインインリンクをお送りします。"
     },
     "web.subscription.message.churned": {
+        "ca": "La teva subscripció premium a {newsletter} ha caducat, però la pots tornar a activar si vols.",
         "cs-CZ": "Tvé prémiové předplatné {newsletter} vypršelo, ale můžeš ho znovu obnovit, pokud chceš.",
         "de": "Ihr Premium-Abonnement von {newsletter} ist abgelaufen, aber Sie können es bei Bedarf erneuern.",
         "en": "Your premium subscription to {newsletter} has expired, but you can upgrade again if you'd like.",
@@ -6309,6 +6624,7 @@
         "ja-JP": "{newsletter} のプレミアムプランの有効期限が終了しました。ご希望の場合は、いつでも再度アップグレードしていただけます。"
     },
     "web.subscription.message.churning": {
+        "ca": "La teva subscripció premium a {newsletter} caducarà al final del cicle de facturació actual.",
         "cs-CZ": "Tvé prémiové předplatné {newsletter} vyprší na konci aktuálního zúčtovacího období.",
         "de": "Ihr Premium-Abonnement von {newsletter} läuft am Ende des aktuellen Abrechnungszeitraums aus.",
         "en": "Your premium subscription to {newsletter} will expire at the end of the current billing cycle.",
@@ -6329,6 +6645,7 @@
         "ja-JP": "{newsletter} のプレミアムプランは、現在の請求期間の終了時に有効期限が切れます。"
     },
     "web.subscription.message.click_to_confirm": {
+        "ca": "Fes-hi clic i ja hi seràs!",
         "cs-CZ": "Klikněte na něj a jste uvnitř!",
         "de": "Klicken Sie darauf und Sie sind dabei!",
         "en": "Click it and you're in!",
@@ -6349,6 +6666,7 @@
         "ja-JP": "クリックすれば完了です！"
     },
     "web.subscription.message.confirmation_email_sent": {
+        "ca": "T'acabem d'enviar un correu per confirmar la teva adreça:",
         "cs-CZ": "Právě jsme vám poslali e-mail pro potvrzení vaší adresy na",
         "de": "Wir haben Ihnen gerade eine E-Mail zur Bestätigung Ihrer Adresse an gesendet",
         "en": "We just sent you an email to confirm your address at",
@@ -6369,6 +6687,7 @@
         "ja-JP": "ご入力いただいた以下のアドレス宛てに、確認メールを送信しました："
     },
     "web.subscription.message.confirmation_error": {
+        "ca": "Hi ha hagut un problema en confirmar la teva subscripció.",
         "cs-CZ": "Něco se pokazilo při potvrzování vašeho předplatného.",
         "de": "Beim Bestätigen Ihres Abonnements ist etwas schiefgelaufen.",
         "en": "Something went wrong when confirming your subscription.",
@@ -6389,6 +6708,7 @@
         "ja-JP": "購読の確認中に問題が発生しました。"
     },
     "web.subscription.message.confirmation_error_title": {
+        "ca": "Error en confirmar la subscripció",
         "cs-CZ": "Chyba při potvrzování předplatného",
         "de": "Fehler bei der Abonnementbestätigung",
         "en": "Subscription Confirmation Error",
@@ -6409,6 +6729,7 @@
         "ja-JP": "購読確認エラー"
     },
     "web.subscription.message.contact_author_at": {
+        "ca": "Pots contactar-hi a {email}.",
         "cs-CZ": "Můžete je kontaktovat na adrese {email}.",
         "de": "Sie können die Person unter {email} kontaktieren.",
         "en": "You can contact them at {email}.",
@@ -6429,6 +6750,7 @@
         "ja-JP": "配信者へのお問い合わせは {email} まで。"
     },
     "web.subscription.message.continue_verification": {
+        "ca": "Per continuar amb la subscripció, completa la verificació d'aquí sota.",
         "cs-CZ": "Pro pokračování v předplatném prosím dokončete níže uvedené ověření.",
         "de": "Um mit Ihrem Abonnement fortzufahren, vervollständigen Sie bitte die untenstehende Verifizierung.",
         "en": "To continue with your subscription, please complete the verification below.",
@@ -6449,6 +6771,7 @@
         "ja-JP": "購読手続きを続けるには、下記の認証を完了してください。"
     },
     "web.subscription.message.customize_interests": {
+        "ca": "Personalitza la subscripció segons els teus interessos.",
         "cs-CZ": "Uprav si odebírání tak, aby odpovídalo tvým zájmům.",
         "de": "Passen Sie Ihr Abonnement an Ihre Interessen an.",
         "en": "Customize your subscription to match your interests.",
@@ -6469,6 +6792,7 @@
         "ja-JP": "あなたの興味に合わせて、配信内容をカスタマイズしましょう。"
     },
     "web.subscription.message.dormant_notice": {
+        "ca": "Ara mateix aquest butlletí està inactiu.",
         "cs-CZ": "Tento newsletter je momentálně neaktivní.",
         "de": "Dieser Newsletter ist derzeit inaktiv.",
         "en": "This newsletter is currently dormant.",
@@ -6489,6 +6813,7 @@
         "ja-JP": "このメルマガは現在、一時的に配信を休止しています。"
     },
     "web.subscription.message.gifted": {
+        "ca": "L'autor de {newsletter} t'ha regalat una subscripció premium.",
         "cs-CZ": "Autor {newsletter} ti daroval bezplatné prémiové předplatné.",
         "de": "Der Autor von {newsletter} hat Ihnen ein kostenloses Premium-Abonnement geschenkt.",
         "en": "The author of {newsletter} has gifted you a free premium subscription.",
@@ -6509,6 +6834,7 @@
         "ja-JP": "{newsletter} の配信者から、プレミアムプランの無料購読がプレゼントされました！"
     },
     "web.subscription.message.magic_link_sent": {
+        "ca": "Mira el correu: t'hi hem enviat un enllaç per iniciar la sessió.",
         "cs-CZ": "Zkontroluj svůj e-mail, abys našel odkaz pro přihlášení.",
         "de": "Prüfen Sie Ihre E-Mails auf einen Anmeldelink.",
         "en": "Check your email for a link to log in.",
@@ -6529,6 +6855,7 @@
         "ja-JP": "送られてきたメールのログインリンクをご確認ください。"
     },
     "web.subscription.message.manage_premium_settings": {
+        "ca": "Gestiona la configuració i les preferències de la teva subscripció premium.",
         "cs-CZ": "Spravujte nastavení a preference prémiového předplatného.",
         "de": "Verwalten Sie Ihre Premium-Abonnement-Einstellungen und Präferenzen.",
         "en": "Manage your premium subscription settings and preferences.",
@@ -6549,6 +6876,7 @@
         "ja-JP": "プレミアム購読の設定を管理します。"
     },
     "web.subscription.message.manage_settings": {
+        "ca": "Gestiona la configuració i les preferències de la teva subscripció.",
         "cs-CZ": "Nastav si odebírání",
         "de": "Verwalten Sie Ihre Abonnement-Einstellungen und Präferenzen.",
         "en": "Manage your subscription settings and preferences.",
@@ -6569,6 +6897,7 @@
         "ja-JP": "購読の設定を管理します。"
     },
     "web.subscription.message.pending_confirmation_via": {
+        "ca": "Ja t'has apuntat a {newsletter} amb {email}, però encara no has confirmat la subscripció.",
         "cs-CZ": "K odběru {newsletter} jste se již přihlásili přes {email}, ale ještě jste ho nepotvrdili.",
         "de": "Sie haben sich bereits mit {email} für {newsletter} angemeldet, Ihr Abonnement aber noch nicht bestätigt.",
         "en": "You've already signed up for {newsletter} via {email}, but haven't confirmed your subscription yet.",
@@ -6589,6 +6918,7 @@
         "ja-JP": "{email} で {newsletter} に登録済みですが、まだ購読が確認されていません。"
     },
     "web.subscription.message.past_due": {
+        "ca": "Tens un pagament endarrerit a {newsletter}!",
         "cs-CZ": "Tvá platba {newsletter} je po splatnosti!",
         "de": "Ihre Zahlung an {newsletter} ist überfällig!",
         "en": "Your payment to {newsletter} is past due!",
@@ -6609,6 +6939,7 @@
         "ja-JP": "{newsletter} のお支払期限が過ぎています。"
     },
     "web.subscription.message.paused": {
+        "ca": "Has posat en pausa la subscripció, però la pots reprendre quan vulguis!",
         "cs-CZ": "Pozastavil jsi své předplatné, ale můžeš ho obnovit, pokud chceš!",
         "de": "Sie haben Ihr Abonnement pausiert, können es aber wieder fortsetzen, wenn Sie möchten!",
         "en": "You've paused your subscription, but you can resume it if you'd like!",
@@ -6629,6 +6960,7 @@
         "ja-JP": "現在のご購読は一時停止中ですが、ご希望の場合はいつでも再開していただけます！"
     },
     "web.subscription.message.premium_logged_in": {
+        "ca": "Ja has iniciat la sessió com a subscriptor premium de {newsletter}!",
         "cs-CZ": "Nyní jsi přihlášen jako prémiový předplatitel {newsletter}!",
         "de": "Sie sind jetzt als Premium-Abonnent von {newsletter} angemeldet!",
         "en": "You're now logged in as a premium subscriber of {newsletter}!",
@@ -6649,6 +6981,7 @@
         "ja-JP": "{newsletter} のプレミアム会員としてログインしました！"
     },
     "web.subscription.message.private_notice": {
+        "ca": "L'autor d'aquest butlletí l'ha fet privat.",
         "cs-CZ": "Autor tohoto newsletteru ho učinil soukromým.",
         "de": "Der Autor dieses Newsletters hat ihn privat gemacht.",
         "en": "The author of this newsletter has made it private.",
@@ -6669,6 +7002,7 @@
         "ja-JP": "このメルマガは、配信者によって非公開に設定されています。"
     },
     "web.subscription.message.read_latest_edition": {
+        "ca": "Llegeix l'últim número",
         "cs-CZ": "Přečti si nejnovější vydání",
         "de": "Neueste Ausgabe lesen",
         "en": "Read the latest edition",
@@ -6689,6 +7023,7 @@
         "ja-JP": "最新号を読む"
     },
     "web.subscription.message.referral_notice": {
+        "ca": "Si et subscrius a aquest butlletí, <strong>{{ referring_subscriber.email }}</strong> rebrà una nota d'agraïment que li dirà que t'hi has apuntat gràcies a la seva recomanació.",
         "cs-CZ": "Když se přihlásíš k odebírání tohoto newsletteru, <strong>{{ referring_subscriber.email }}</strong> dostane milé poděkování za to, že jejich doporučení zafungovalo.",
         "de": "Wenn Sie diesen Newsletter abonnieren, erhält <strong>{{ referring_subscriber.email }}</strong> eine Dankesnachricht, die sie darüber informiert, dass Sie sich über ihre Empfehlung angemeldet haben.",
         "en": "If you subscribe to this newsletter, <strong>{{ referring_subscriber.email }}</strong> will get a nice thank-you note letting them know that you signed up from their referral.",
@@ -6709,6 +7044,7 @@
         "ja-JP": "このメルマガに登録すると、紹介者である {{ referring_subscriber.email }} さんに、あなたの登録を知らせる素敵なサンクスメールが届きます。"
     },
     "web.subscription.message.regular_can_upgrade": {
+        "ca": "Ja tens una subscripció a {newsletter}, però pots passar a una de pagament si vols!",
         "cs-CZ": "Jsi přihlášen k odběru {newsletter}, ale můžeš si zvolit i placené předplatné, pokud chceš!",
         "de": "Sie haben {newsletter} abonniert, können aber auf ein bezahltes Abonnement upgraden, wenn Sie möchten!",
         "en": "You're subscribed to {newsletter}, but can upgrade to a paid subscription if you'd like!",
@@ -6729,6 +7065,7 @@
         "ja-JP": "現在 {newsletter} を購読中ですが、ご希望の場合は有料購読へアップグレードすることもできます！"
     },
     "web.subscription.message.subscribed_to": {
+        "ca": "T'has subscrit correctament a",
         "cs-CZ": "Úspěšně jste se přihlásili k odběru",
         "de": "Sie haben sich erfolgreich angemeldet für",
         "en": "You've successfully subscribed to",
@@ -6749,6 +7086,7 @@
         "ja-JP": "の購読が完了しました。"
     },
     "web.subscription.message.subscribed_via": {
+        "ca": "Ja tens una subscripció a {newsletter} amb {email}.",
         "cs-CZ": "Jste přihlášeni k odběru {newsletter} přes {email}.",
         "de": "Sie haben {newsletter} über {email} abonniert.",
         "en": "You're already subscribed to {newsletter} via {email}.",
@@ -6769,6 +7107,7 @@
         "ja-JP": "現在 {email} で {newsletter} を購読中です。"
     },
     "web.subscription.message.success": {
+        "ca": "Subscripció feta",
         "cs-CZ": "Úspěšné předplatné",
         "de": "Abonnement erfolgreich",
         "en": "Subscription Success",
@@ -6789,6 +7128,7 @@
         "ja-JP": "購読登録が完了しました！"
     },
     "web.subscription.message.support_by_upgrading": {
+        "ca": "Dona suport a aquest butlletí millorant la teva subscripció.",
         "cs-CZ": "Podpoř tento newsletter upgradem svého předplatného.",
         "de": "Unterstützen Sie diesen Newsletter durch ein Upgrade Ihres Abonnements.",
         "en": "Support this newsletter by upgrading your subscription.",
@@ -6809,6 +7149,7 @@
         "ja-JP": "有料購読にアップグレードして、このメルマガを応援しませんか？"
     },
     "web.subscription.message.unpaid_finish_subscription": {
+        "ca": "Per acabar de subscriure't a {newsletter}, fes clic aquí sota i millora la subscripció.",
         "cs-CZ": "Pro dokončení předplatného {newsletter} klikni níže pro upgrade svého předplatného.",
         "de": "Um Ihr Abonnement von {newsletter} abzuschließen, klicken Sie unten, um Ihr Abonnement zu upgraden.",
         "en": "To finish subscribing to {newsletter}, click below to upgrade your subscription.",
@@ -6829,6 +7170,7 @@
         "ja-JP": "{newsletter} の購読を完了するには、以下をクリックしてプランをアップグレードしてください。"
     },
     "web.subscription.message.unsubscribe_reason_prompt": {
+        "ca": "Abans de marxar, ens vols dir per què et dones de baixa?",
         "cs-CZ": "Než odejdete, mohli byste nám říct, proč se odhlašujete?",
         "de": "Würden Sie uns vor dem Gehen mitteilen, warum Sie sich abmelden?",
         "en": "Before you go, would you mind sharing why you're unsubscribing?",
@@ -6849,6 +7191,7 @@
         "ja-JP": "よろしければ、配信停止の理由をお聞かせいただけませんか？"
     },
     "web.subscription.message.unsubscribe_confirm": {
+        "ca": "Segur que et vols donar de baixa? Ja no rebràs més correus d'aquest butlletí.",
         "cs-CZ": "Opravdu se chcete odhlásit? Přestanete dostávat e-maily z tohoto newsletteru.",
         "nl-NL": "Weet je zeker dat je je wilt afmelden? Je ontvangt dan geen e-mails meer van deze nieuwsbrief.",
         "en": "Are you sure you want to unsubscribe? You will no longer receive emails from this newsletter.",
@@ -6869,6 +7212,7 @@
         "sv-SE": "Är du säker på att du vill avsluta prenumerationen? Du kommer inte längre att få e-post från det här nyhetsbrevet."
     },
     "web.subscription.message.invalid_email_address": {
+        "ca": "Introdueix una adreça electrònica vàlida",
         "cs-CZ": "Zadejte prosím platnou e-mailovou adresu",
         "nl-NL": "Voer een geldig e-mailadres in",
         "en": "Please enter a valid email address",
@@ -6889,6 +7233,7 @@
         "sv-SE": "Ange en giltig e-postadress"
     },
     "web.subscription.message.referral_code_format": {
+        "ca": "El codi de recomanació ha de tenir exactament 6 lletres (a-z)",
         "cs-CZ": "Doporučující kód musí mít přesně 6 písmen (a–z)",
         "nl-NL": "De verwijzingscode moet precies 6 letters bevatten (a-z)",
         "en": "Referral code must be exactly 6 letters (a-z)",
@@ -6909,6 +7254,7 @@
         "sv-SE": "Hänvisningskoden måste vara exakt 6 bokstäver (a–z)"
     },
     "web.subscription.message.unsubscribed_from": {
+        "ca": "T'has donat de baixa de {newsletter}.",
         "cs-CZ": "Odhlásil jsi odběr {newsletter}.",
         "de": "Sie haben {newsletter} abbestellt.",
         "en": "You unsubscribed from {newsletter}.",
@@ -6929,6 +7275,7 @@
         "ja-JP": "{newsletter} の配信を停止しました。"
     },
     "web.subscription.message.via_email_at": {
+        "ca": "amb la teva adreça electrònica",
         "cs-CZ": "přes váš e-mail na",
         "de": "über Ihre E-Mail-Adresse bei",
         "en": "via your email at",
@@ -6949,6 +7296,7 @@
         "ja-JP": "ご登録のメールアドレス宛てに"
     },
     "web.subscription.message.your_gift_subscription_details": {
+        "ca": "T'han regalat una subscripció premium.",
         "cs-CZ": "Bylo ti darováno bezplatné prémiové předplatné.",
         "de": "Sie haben ein kostenloses Premium-Abonnement geschenkt bekommen.",
         "en": "You've been gifted a free premium subscription.",
@@ -6969,6 +7317,7 @@
         "ja-JP": "プレミアムプランの無料購読がプレゼントされました！"
     },
     "web.subscription.reason.no_longer_want": {
+        "ca": "Ja no vull rebre aquest butlletí.",
         "cs-CZ": "Nechci už tento newsletter dostávat.",
         "de": "Ich möchte diesen Newsletter nicht mehr erhalten.",
         "en": "I no longer want to receive this newsletter.",
@@ -6989,6 +7338,7 @@
         "ja-JP": "配信を希望しなくなった"
     },
     "web.subscription.reason.spam": {
+        "ca": "Aquest butlletí és correu brossa.",
         "cs-CZ": "Tento newsletter je spam.",
         "de": "Dieser Newsletter ist Spam.",
         "en": "This newsletter is spam.",
@@ -7009,6 +7359,7 @@
         "ja-JP": "スパム（迷惑メール）である"
     },
     "web.subscription.reason.rss": {
+        "ca": "M'hi he subscrit per RSS.",
         "cs-CZ": "Přihlásil(a) jsem se raději přes RSS.",
         "de": "Ich habe mich stattdessen über RSS angemeldet.",
         "en": "I subscribed via RSS instead.",
@@ -7029,6 +7380,7 @@
         "ja-JP": "代わりにRSSで購読しているため"
     },
     "web.subscription.reason.inappropriate": {
+        "ca": "Aquest butlletí és inapropiat.",
         "cs-CZ": "Tento newsletter je nevhodný.",
         "de": "Dieser Newsletter ist unangemessen.",
         "en": "This newsletter is inappropriate.",
@@ -7049,6 +7401,7 @@
         "ja-JP": "内容が不適切である"
     },
     "web.survey.label.your_answer": {
+        "ca": "La teva resposta",
         "cs-CZ": "Vaše odpověď",
         "de": "Ihre Antwort",
         "en": "Your answer",
@@ -7069,6 +7422,7 @@
         "ja-JP": "あなたの回答"
     },
     "web.survey.message.already_answered": {
+        "ca": "Ja has respost la pregunta de",
         "cs-CZ": "Už jste odpověděli na otázku položenou",
         "de": "Sie haben die Frage von bereits beantwortet",
         "en": "You've already answered the question posed by",
@@ -7089,6 +7443,7 @@
         "ja-JP": "既に質問に回答済みです："
     },
     "web.survey.message.already_completed": {
+        "ca": "Enquesta ja completada",
         "cs-CZ": "Průzkum již dokončen",
         "de": "Umfrage bereits abgeschlossen",
         "en": "Already completed survey",
@@ -7109,6 +7464,7 @@
         "ja-JP": "このアンケートは回答済みです"
     },
     "web.survey.message.closed": {
+        "ca": "Aquesta enquesta està tancada.",
         "cs-CZ": "Tento průzkum je uzavřen.",
         "de": "Diese Umfrage ist geschlossen.",
         "en": "This survey is closed.",
@@ -7129,6 +7485,7 @@
         "ja-JP": "このアンケートは終了しました。"
     },
     "web.survey.message.complete": {
+        "ca": "Enquesta completada",
         "cs-CZ": "Průzkum dokončen",
         "de": "Umfrage abgeschlossen",
         "en": "Survey complete",
@@ -7149,6 +7506,7 @@
         "ja-JP": "アンケート完了"
     },
     "web.survey.message.confirm_to_respond": {
+        "ca": "Confirma la teva adreça i registrarem la resposta.",
         "cs-CZ": "Potvrďte svou adresu a vaši odpověď zaznamenáme.",
         "de": "Bestätigen Sie Ihre Adresse, dann speichern wir Ihre Antwort.",
         "en": "Confirm your address and we'll record your answer.",
@@ -7169,6 +7527,7 @@
         "ja-JP": "アドレスを確認すると、回答が記録されます。"
     },
     "web.survey.message.from": {
+        "ca": "L'enquesta de",
         "cs-CZ": "Průzkum od",
         "de": "Die Umfrage von",
         "en": "The survey from",
@@ -7189,6 +7548,7 @@
         "ja-JP": "からのアンケート"
     },
     "web.survey.message.has_ended": {
+        "ca": "L'enquesta s'ha acabat",
         "cs-CZ": "Průzkum skončil",
         "de": "Umfrage beendet",
         "en": "Survey Has Ended",
@@ -7209,6 +7569,7 @@
         "ja-JP": "このアンケートは終了しました"
     },
     "web.survey.message.not_found": {
+        "ca": "No s'ha trobat l'enquesta",
         "cs-CZ": "Průzkum nenalezen",
         "de": "Umfrage nicht gefunden",
         "en": "Survey Not Found",
@@ -7229,6 +7590,7 @@
         "ja-JP": "アンケートが見つかりません"
     },
     "web.survey.message.now_closed": {
+        "ca": "ja està tancada. Gràcies per l'interès, però ja no acceptem més respostes.",
         "cs-CZ": "je nyní uzavřen. Děkujeme za váš zájem, ale již nepřijímáme odpovědi.",
         "de": "ist jetzt geschlossen. Vielen Dank für Ihr Interesse, aber wir akzeptieren keine Antworten mehr.",
         "en": "is now closed. Thank you for your interest, but we are no longer accepting responses.",
@@ -7249,6 +7611,7 @@
         "ja-JP": "は終了いたしました。ご関心を寄せていただきありがとうございます。恐れ入りますが、現在は新規の受付を行っておりません。"
     },
     "web.survey.message.one_response": {
+        "ca": "Només pots respondre una vegada.",
         "cs-CZ": "Odpovědět lze pouze jednou.",
         "de": "Sie können nur einmal antworten.",
         "en": "You can only answer once.",
@@ -7269,6 +7632,7 @@
         "ja-JP": "回答できるのは1回のみです。"
     },
     "web.survey.message.still_draft": {
+        "ca": "encara és un esborrany. Estigues al cas de la safata d'entrada per rebre la versió definitiva del correu.",
         "cs-CZ": "je stále v režimu konceptu. Sleduj svou schránku, až přijde finální verze e-mailu.",
         "de": "befindet sich noch im Entwurfsmodus. Halten Sie Ausschau nach der finalen Version der E-Mail in Ihrem Posteingang.",
         "en": "is still in draft mode. Keep an eye on your inbox for the final version of the email.",
@@ -7289,6 +7653,7 @@
         "ja-JP": "は現在下書き状態です。最終版のメールが届くまで受信箱をチェックしてお待ちください。"
     },
     "web.survey.message.successfully_answered": {
+        "ca": "Has respost correctament la pregunta de",
         "cs-CZ": "Úspěšně jste odpověděli na otázku položenou",
         "de": "Sie haben die Frage von erfolgreich beantwortet",
         "en": "You've successfully answered the question posed by",
@@ -7309,6 +7674,7 @@
         "ja-JP": "への回答を送信しました。"
     },
     "web.survey.message.you_responded": {
+        "ca": "Ja has respost!",
         "cs-CZ": "Odpověděli jste!",
         "de": "Sie haben geantwortet!",
         "en": "You've responded!",
@@ -7329,6 +7695,7 @@
         "ja-JP": "回答を送信しました！"
     },
     "email.subscription.message.welcome_thanks_for_subscribing": {
+        "ca": "Et donem la benvinguda i gràcies per subscriure't a **{{ newsletter.name }}**!",
         "cs-CZ": "Vítejte a děkujeme za přihlášení k odběru **{{ newsletter.name }}**!",
         "de": "Willkommen, und vielen Dank für Ihr Abonnement bei **{{ newsletter.name }}**!",
         "en": "Welcome, and thanks for subscribing to **{{ newsletter.name }}**!",
@@ -7349,6 +7716,7 @@
         "ja-JP": "ようこそ！{{ newsletter.name }}への購読ありがとうございます！"
     },
     "email.subscription.message.you_will_start_receiving": {
+        "ca": "Començaràs a rebre els correus aquí mateix, a la safata d'entrada.",
         "cs-CZ": "E-maily vám budou chodit rovnou do schránky.",
         "de": "Sie erhalten die E-Mails direkt in Ihrem Posteingang.",
         "en": "You'll start receiving emails right here in your inbox.",
@@ -7369,6 +7737,7 @@
         "ja-JP": "これからの配信メールは、こちらに直接メールが届きます。"
     },
     "email.subscription.action.sign_up_for_premium": {
+        "ca": "[Fes-te una subscripció premium]({{ premium_subscribe_url }}).",
         "cs-CZ": "[Přihlaste se k premium předplatnému]({{ premium_subscribe_url }}).",
         "de": "[Premium-Abonnement abschließen]({{ premium_subscribe_url }}).",
         "en": "[Sign up for a premium subscription]({{ premium_subscribe_url }}).",
@@ -7389,6 +7758,7 @@
         "ja-JP": "[プレミアム購読に申し込む]({{ premium_subscribe_url }})。"
     },
     "email.subscription.message.premium_canceled_successfully": {
+        "ca": "Has cancel·lat correctament la teva subscripció a {{ newsletter.name }}.",
         "cs-CZ": "Úspěšně jste zrušili své předplatné u {{ newsletter.name }}.",
         "de": "Sie haben Ihr Abonnement bei {{ newsletter.name }} erfolgreich gekündigt.",
         "en": "You've successfully canceled your subscription to {{ newsletter.name }}.",
@@ -7409,6 +7779,7 @@
         "ja-JP": "{{ newsletter.name }} の購読を正常に解除しました。"
     },
     "email.subscription.message.no_longer_receive_premium": {
+        "ca": "Ja no rebràs els correus premium de {{ newsletter.name }}, però pots continuar rebent correus de {{ newsletter.name }} si tens la subscripció gratuïta al butlletí.",
         "cs-CZ": "Již nebudete dostávat premium e-maily od {{ newsletter.name }}, ale pokud jste přihlášeni k bezplatné verzi newsletteru, můžete od {{ newsletter.name }} stále dostávat e-maily.",
         "de": "Sie erhalten keine Premium-E-Mails mehr von {{ newsletter.name }}, können aber weiterhin E-Mails von {{ newsletter.name }} erhalten, wenn Sie die kostenlose Version des Newsletters abonniert haben.",
         "en": "You will no longer receive premium emails from {{ newsletter.name }}, though you may still receive emails from {{ newsletter.name }} if you are subscribed to the free version of the newsletter.",
@@ -7429,6 +7800,7 @@
         "ja-JP": "{{ newsletter.name }} からのプレミアム限定メールの配信は停止されますが、無料版を購読されている場合は、引き続き {{ newsletter.name }} からの通常のメールを受信いただけます。"
     },
     "email.subscription.message.premium_paused_successfully": {
+        "ca": "Has posat en pausa la teva subscripció a {{ subscriber.newsletter.name }}!",
         "cs-CZ": "Úspěšně jste pozastavili své předplatné u {{ subscriber.newsletter.name }}!",
         "de": "Sie haben Ihr Abonnement bei {{ subscriber.newsletter.name }} erfolgreich pausiert!",
         "en": "You've successfully paused your subscription to {{ subscriber.newsletter.name }}!",
@@ -7449,6 +7821,7 @@
         "ja-JP": "{{ subscriber.newsletter.name }} の購読を正常に一時停止しました。"
     },
     "email.subscription.message.not_receive_during_pause": {
+        "ca": "Mentre duri la pausa no rebràs correus premium, i no et cobrarem res fins que reprenguis la subscripció.",
         "cs-CZ": "Po dobu pozastavení nebudete dostávat premium e-maily a nebudete účtováni, dokud své předplatné neobnovíte.",
         "de": "Während der Pause erhalten Sie keine Premium-E-Mails, und es werden keine Zahlungen eingezogen, bis Sie Ihr Abonnement fortsetzen.",
         "en": "You will not receive premium emails for the duration of your pause, and you won't be charged until you resume your subscription.",
@@ -7469,6 +7842,7 @@
         "ja-JP": "一時停止期間中は、プレミアム限定メールの配信は行われません。また、購読を再開されるまで料金が請求されることはありません。"
     },
     "email.subscription.message.premium_resumed_successfully": {
+        "ca": "S'ha reprès la teva subscripció premium a {{ subscriber.newsletter.name }}!",
         "cs-CZ": "Vaše premium předplatné u {{ subscriber.newsletter.name }} bylo obnoveno!",
         "de": "Ihr Premium-Abonnement bei {{ subscriber.newsletter.name }} wurde wieder aktiviert!",
         "en": "Your premium subscription to {{ subscriber.newsletter.name }} has been resumed!",
@@ -7489,6 +7863,7 @@
         "ja-JP": "{{ subscriber.newsletter.name }} のプレミアム購読が再開されました！"
     },
     "email.subscription.message.charged_again_after_resume": {
+        "ca": "A partir d'avui et tornarem a cobrar la subscripció i tornaràs a rebre els correus premium que enviï l'autor.",
         "cs-CZ": "Od dnešního dne vám budou opět účtovány poplatky za předplatné a budete dostávat veškeré premium e-maily, které autor odešle.",
         "de": "Ab heute wird Ihnen Ihr Abonnement wieder in Rechnung gestellt, und Sie erhalten alle Premium-E-Mails, die der Autor verschickt.",
         "en": "Starting today, you'll start to be charged again for your subscription, as well as receive any premium emails the author sends out.",
@@ -7509,6 +7884,7 @@
         "ja-JP": "本日より、有料購読（サブスクリプション）の課金が再開されます。また、配信者が送信する有料会員限定のメールもすべて受信できるようになります。"
     },
     "email.subscription.subject.confirm_subscription": {
+        "ca": "Confirma la teva subscripció a {newsletter_name}",
         "cs-CZ": "Potvrďte své přihlášení k odběru {newsletter_name}",
         "de": "Bestätigen Sie Ihr Abonnement von {newsletter_name}",
         "en": "Confirm your subscription to {newsletter_name}",
@@ -7529,6 +7905,7 @@
         "ja-JP": "{newsletter_name} への購読を確定してください。"
     },
     "email.subscription.subject.confirm_subscription_reminder": {
+        "ca": "Recordatori: confirma la teva subscripció a {newsletter_name}",
         "cs-CZ": "Připomínka: potvrďte své přihlášení k odběru {newsletter_name}",
         "de": "Erinnerung: Bestätigen Sie Ihr Abonnement von {newsletter_name}",
         "en": "Reminder to confirm your subscription to {newsletter_name}",
@@ -7549,6 +7926,7 @@
         "ja-JP": "【重要・再送】{newsletter_name} への購読確定のお願い"
     },
     "email.subscription.subject.premium_confirmed": {
+        "ca": "Ja tens una subscripció de pagament a {newsletter_name}",
         "cs-CZ": "Nyní jste platícím odběratelem {newsletter_name}",
         "de": "Sie sind jetzt ein zahlender Abonnent von {newsletter_name}",
         "en": "You're now a paying subscriber of {newsletter_name}",
@@ -7569,6 +7947,7 @@
         "ja-JP": "{newsletter_name} のプレミアム購読へのご登録が完了しました！"
     },
     "email.subscription.subject.premium_churned": {
+        "ca": "Has cancel·lat la teva subscripció premium a {newsletter_name}",
         "cs-CZ": "Zrušili jste své premium předplatné u {newsletter_name}",
         "de": "Sie haben Ihr Premium-Abonnement bei {newsletter_name} gekündigt",
         "en": "You've canceled your premium subscription to {newsletter_name}",
@@ -7589,6 +7968,7 @@
         "ja-JP": "{newsletter_name} のプレミアム購読をキャンセルしました。"
     },
     "email.subscription.subject.premium_paused": {
+        "ca": "Has posat en pausa la teva subscripció premium a {newsletter_name}",
         "cs-CZ": "Pozastavili jste své premium předplatné u {newsletter_name}",
         "de": "Sie haben Ihr Premium-Abonnement bei {newsletter_name} pausiert",
         "en": "You've paused your premium subscription to {newsletter_name}",
@@ -7609,6 +7989,7 @@
         "ja-JP": "{newsletter_name} のプレミアム購読を一時停止しました。"
     },
     "email.subscription.subject.premium_resumed": {
+        "ca": "Has reprès la teva subscripció premium a {newsletter_name}",
         "cs-CZ": "Obnovili jste své premium předplatné u {newsletter_name}",
         "de": "Sie haben Ihr Premium-Abonnement bei {newsletter_name} fortgesetzt",
         "en": "You've resumed your premium subscription to {newsletter_name}",
@@ -7629,6 +8010,7 @@
         "ja-JP": "{newsletter_name} のプレミアム購読を再開しました。"
     },
     "email.subscription.message.you_are_out": {
+        "ca": "T'has donat de baixa",
         "cs-CZ": "Odhlášeno",
         "de": "Sie sind abgemeldet",
         "en": "You're out",
@@ -7649,6 +8031,7 @@
         "ja-JP": "配信を停止しました。"
     },
     "web.subscription.action.pause": {
+        "ca": "Posa en pausa la subscripció",
         "cs-CZ": "Pozastavit předplatné",
         "de": "Abonnement pausieren",
         "en": "Pause subscription",
@@ -7669,6 +8052,7 @@
         "ja-JP": "購読を一時停止"
     },
     "web.subscription.action.resume": {
+        "ca": "Reprèn la subscripció",
         "cs-CZ": "Obnovit předplatné",
         "de": "Abonnement fortsetzen",
         "en": "Resume subscription",
@@ -7689,6 +8073,7 @@
         "ja-JP": "購読を再開"
     },
     "web.subscription.action.reactivate": {
+        "ca": "Reactiva la subscripció",
         "cs-CZ": "Znovu aktivovat předplatné",
         "nl-NL": "Abonnement heractiveren",
         "en": "Reactivate subscription",
@@ -7709,6 +8094,7 @@
         "sv-SE": "Återaktivera prenumerationen"
     },
     "web.subscription.action.deleting": {
+        "ca": "S'està suprimint...",
         "cs-CZ": "Mazání...",
         "nl-NL": "Verwijderen...",
         "en": "Deleting...",
@@ -7729,6 +8115,7 @@
         "sv-SE": "Tar bort..."
     },
     "web.subscription.action.processing": {
+        "ca": "S'està processant...",
         "cs-CZ": "Zpracování...",
         "nl-NL": "Verwerken...",
         "en": "Processing...",
@@ -7749,6 +8136,7 @@
         "sv-SE": "Bearbetar..."
     },
     "web.subscription.action.saving": {
+        "ca": "S'està desant...",
         "cs-CZ": "Ukládání...",
         "nl-NL": "Opslaan...",
         "en": "Saving...",
@@ -7769,6 +8157,7 @@
         "sv-SE": "Sparar..."
     },
     "web.subscription.action.updating": {
+        "ca": "S'està actualitzant...",
         "cs-CZ": "Aktualizace...",
         "nl-NL": "Bijwerken...",
         "en": "Updating...",
@@ -7789,6 +8178,7 @@
         "sv-SE": "Uppdaterar..."
     },
     "web.subscription.action.change_plan": {
+        "ca": "Canvia de pla",
         "cs-CZ": "Změnit tarif",
         "de": "Tarif ändern",
         "en": "Change plan",
@@ -7809,6 +8199,7 @@
         "ja-JP": "プランを変更"
     },
     "web.subscription.action.update_payment_method": {
+        "ca": "Actualitza el mètode de pagament",
         "cs-CZ": "Aktualizovat platební metodu",
         "de": "Zahlungsmethode aktualisieren",
         "en": "Update payment method",
@@ -7829,6 +8220,7 @@
         "ja-JP": "支払い方法を更新"
     },
     "web.subscription.label.payment_method": {
+        "ca": "Mètode de pagament",
         "cs-CZ": "Platební metoda",
         "de": "Zahlungsmethode",
         "en": "Payment method",
@@ -7849,6 +8241,7 @@
         "ja-JP": "支払い方法"
     },
     "web.subscription.label.member_since": {
+        "ca": "Membre des de",
         "cs-CZ": "Členem od",
         "nl-NL": "Lid sinds",
         "en": "Member since",
@@ -7869,6 +8262,7 @@
         "sv-SE": "Medlem sedan"
     },
     "web.subscription.label.billing_frequency": {
+        "ca": "Freqüència de facturació",
         "cs-CZ": "Frekvence plateb",
         "de": "Abrechnungsintervall",
         "en": "Billing frequency",
@@ -7889,6 +8283,7 @@
         "tr": "Faturalandırma sıklığı"
     },
     "web.subscription.label.tier": {
+        "ca": "Nivell de subscripció",
         "cs-CZ": "Úroveň členství",
         "de": "Mitgliedschaftsstufe",
         "en": "Membership tier",
@@ -7909,6 +8304,7 @@
         "tr": "Üyelik seviyesi"
     },
     "web.subscription.label.billing_history": {
+        "ca": "Historial de facturació",
         "cs-CZ": "Historie plateb",
         "nl-NL": "Factuurgeschiedenis",
         "en": "Billing history",
@@ -7929,6 +8325,7 @@
         "sv-SE": "Faktureringshistorik"
     },
     "web.subscription.label.data_and_feeds": {
+        "ca": "Dades i canals",
         "cs-CZ": "Data a kanály",
         "nl-NL": "Gegevens en feeds",
         "en": "Data & feeds",
@@ -7949,6 +8346,7 @@
         "sv-SE": "Data och flöden"
     },
     "web.subscription.label.your_comments": {
+        "ca": "Els teus comentaris",
         "cs-CZ": "Vaše komentáře",
         "nl-NL": "Je reacties",
         "en": "Your comments",
@@ -7969,6 +8367,7 @@
         "sv-SE": "Dina kommentarer"
     },
     "web.subscription.message.change_plan_subtitle": {
+        "ca": "Canvia de pla. Els canvis s'aplicaran a la pròxima renovació.",
         "cs-CZ": "Změňte svůj tarif. Změny se projeví při příští platbě.",
         "de": "Wechseln Sie Ihren Tarif. Änderungen werden bei Ihrer nächsten Verlängerung wirksam.",
         "en": "Switch your plan. Changes take effect at your next renewal.",
@@ -7989,6 +8388,7 @@
         "ja-JP": "プランを切り替えます。変更は次回の更新時に反映されます。"
     },
     "web.subscription.badge.current": {
+        "ca": "Actual",
         "cs-CZ": "Aktuální",
         "de": "Aktuell",
         "en": "Current",
@@ -8009,6 +8409,7 @@
         "ja-JP": "現在"
     },
     "web.subscription.badge.save_percent": {
+        "ca": "Estalvia un {{ percent }} %",
         "cs-CZ": "Ušetřete {{ percent }} %",
         "de": "{{ percent }} % sparen",
         "en": "Save {{ percent }}%",
@@ -8029,6 +8430,7 @@
         "ja-JP": "{{ percent }}%お得"
     },
     "web.subscription.action.confirm_change": {
+        "ca": "Confirma el canvi",
         "cs-CZ": "Potvrdit změnu",
         "de": "Änderung bestätigen",
         "en": "Confirm change",
@@ -8049,6 +8451,7 @@
         "ja-JP": "変更を確認"
     },
     "web.subscription.message.cancel_confirm": {
+        "ca": "Segur que vols cancel·lar la subscripció? Hi tindràs accés fins al final del període de facturació actual, i fins aleshores la pots reactivar quan vulguis.",
         "cs-CZ": "Opravdu chcete zrušit své předplatné? Přístup vám zůstane do konce aktuálního zúčtovacího období a kdykoli předtím jej můžete znovu aktivovat.",
         "de": "Möchten Sie Ihr Abonnement wirklich kündigen? Sie behalten Ihren Zugang bis zum Ende des aktuellen Abrechnungszeitraums. Bis dahin können Sie Ihr Abonnement jederzeit reaktivieren.",
         "en": "Are you sure you want to cancel your subscription? You'll keep access until the end of your current billing period, and you can reactivate anytime before then.",
@@ -8069,6 +8472,7 @@
         "ja-JP": "本当にサブスクリプションを解約しますか？現在の請求期間の終了までアクセスは維持され、それまでの間はいつでも再開できます。"
     },
     "web.subscription.message.card_secured_by_stripe": {
+        "ca": "Stripe xifra i processa la targeta de manera segura.",
         "cs-CZ": "Vaše karta je šifrována a bezpečně zpracována službou Stripe.",
         "de": "Ihre Karte wird verschlüsselt und sicher von Stripe verarbeitet.",
         "en": "Your card is encrypted and processed securely by Stripe.",
@@ -8089,6 +8493,7 @@
         "ja-JP": "カード情報は暗号化され、Stripeによって安全に処理されます。"
     },
     "web.subscription.message.card_declined": {
+        "ca": "Aquesta targeta es va rebutjar el {{ premium.declined_on }}. Actualitza-la per recuperar l'accés.",
         "cs-CZ": "Tato karta byla odmítnuta {{ premium.declined_on }}. Aktualizujte ji, abyste obnovili přístup.",
         "nl-NL": "Deze kaart is geweigerd op {{ premium.declined_on }}. Werk deze bij om je toegang te herstellen.",
         "en": "This card was declined on {{ premium.declined_on }}. Update it to restore access.",
@@ -8109,6 +8514,7 @@
         "sv-SE": "Det här kortet avvisades {{ premium.declined_on }}. Uppdatera det för att återställa åtkomsten."
     },
     "web.subscription.message.rss_prompt": {
+        "ca": "Obtén el canal RSS de les teves publicacions.",
         "cs-CZ": "Získejte RSS kanál pro své příspěvky.",
         "nl-NL": "Haal de RSS-feed voor je berichten op.",
         "en": "Grab the RSS feed for your posts.",
@@ -8129,6 +8535,7 @@
         "sv-SE": "Hämta RSS-flödet för dina inlägg."
     },
     "web.subscription.label.card_expires": {
+        "ca": "Caducitat: {{ date }}",
         "cs-CZ": "Platnost do {{ date }}",
         "de": "Gültig bis {{ date }}",
         "en": "Expires {{ date }}",
@@ -8149,6 +8556,7 @@
         "ja-JP": "有効期限 {{ date }}"
     },
     "web.form.label.name_on_card": {
+        "ca": "Nom que figura a la targeta",
         "cs-CZ": "Jméno na kartě",
         "de": "Name auf der Karte",
         "en": "Name on card",
@@ -8169,6 +8577,7 @@
         "ja-JP": "カード名義"
     },
     "web.subscription.action.save_card": {
+        "ca": "Desa la targeta",
         "cs-CZ": "Uložit kartu",
         "de": "Karte speichern",
         "en": "Save card",
@@ -8189,6 +8598,7 @@
         "ja-JP": "カードを保存"
     },
     "web.subscription.price.from": {
+        "ca": "des de {{ amount }}",
         "en": "from {{ amount }}",
         "cs-CZ": "od {{ amount }}",
         "de": "ab {{ amount }}",
@@ -8209,6 +8619,7 @@
         "tr": "{{ amount }}'dan itibaren"
     },
     "web.subscription.price.per_month_short": {
+        "ca": "{{ amount }}/mes",
         "en": "{{ amount }}/mo",
         "cs-CZ": "{{ amount }}/měs.",
         "de": "{{ amount }}/Mon.",
@@ -8229,6 +8640,7 @@
         "tr": "{{ amount }}/ay"
     },
     "web.subscription.price.per_year_short": {
+        "ca": "{{ amount }}/any",
         "en": "{{ amount }}/yr",
         "cs-CZ": "{{ amount }}/rok",
         "de": "{{ amount }}/J.",
@@ -8249,6 +8661,7 @@
         "tr": "{{ amount }}/yıl"
     },
     "web.subscription.price.billed_yearly": {
+        "ca": "es factura {{ amount }}/any",
         "en": "billed {{ amount }}/yr",
         "cs-CZ": "účtováno {{ amount }}/rok",
         "de": "{{ amount }}/J. berechnet",
@@ -8269,6 +8682,7 @@
         "tr": "{{ amount }}/yıl faturalandırılır"
     },
     "web.subscription.price.per_month": {
+        "ca": "{{ amount }}/mes",
         "en": "{{ amount }}/month",
         "cs-CZ": "{{ amount }}/měsíc",
         "de": "{{ amount }}/Monat",
@@ -8289,6 +8703,7 @@
         "tr": "{{ amount }}/ay"
     },
     "web.subscription.price.per_year": {
+        "ca": "{{ amount }}/any",
         "en": "{{ amount }}/year",
         "cs-CZ": "{{ amount }}/rok",
         "de": "{{ amount }}/Jahr",
@@ -8309,6 +8724,7 @@
         "tr": "{{ amount }}/yıl"
     },
     "web.subscription.price.suggested": {
+        "ca": "{{ range }} · suggerit: {{ amount }}",
         "en": "{{ range }} · suggested {{ amount }}",
         "cs-CZ": "{{ range }} · doporučeno {{ amount }}",
         "de": "{{ range }} · empfohlen {{ amount }}",
@@ -8329,6 +8745,7 @@
         "tr": "{{ range }} · önerilen {{ amount }}"
     },
     "web.form.validation.amount_minimum": {
+        "ca": "El mínim és {{ amount }}",
         "en": "Minimum is {{ amount }}",
         "cs-CZ": "Minimum je {{ amount }}",
         "de": "Mindestbetrag ist {{ amount }}",
@@ -8349,6 +8766,7 @@
         "tr": "En az {{ amount }}"
     },
     "web.form.validation.amount_maximum": {
+        "ca": "El màxim és {{ amount }}",
         "en": "Maximum is {{ amount }}",
         "cs-CZ": "Maximum je {{ amount }}",
         "de": "Höchstbetrag ist {{ amount }}",
@@ -8369,6 +8787,7 @@
         "tr": "En fazla {{ amount }}"
     },
     "web.subscription.summary.one_time": {
+        "ca": "Pagament únic",
         "en": "One-time payment",
         "cs-CZ": "Jednorázová platba",
         "de": "Einmalige Zahlung",
@@ -8389,6 +8808,7 @@
         "tr": "Tek seferlik ödeme"
     },
     "web.subscription.summary.free_trial": {
+        "ca": "Gratis durant {{ days }} dies · cancel·la quan vulguis",
         "en": "Free for {{ days }} days · cancel anytime",
         "cs-CZ": "Zdarma na {{ days }} dní · zrušení kdykoli",
         "de": "{{ days }} Tage kostenlos · jederzeit kündbar",
@@ -8409,6 +8829,7 @@
         "tr": "{{ days }} gün ücretsiz · istediğiniz zaman iptal edin"
     },
     "web.subscription.summary.then_price": {
+        "ca": "després, {{ price }}",
         "en": "then {{ price }}",
         "cs-CZ": "poté {{ price }}",
         "de": "danach {{ price }}",
@@ -8429,6 +8850,7 @@
         "tr": "sonra {{ price }}"
     },
     "web.subscription.summary.billed_yearly": {
+        "ca": "Facturació anual · cancel·la quan vulguis",
         "en": "Billed yearly · cancel anytime",
         "cs-CZ": "Účtováno ročně · zrušení kdykoli",
         "de": "Jährliche Abrechnung · jederzeit kündbar",
@@ -8449,6 +8871,7 @@
         "tr": "Yıllık faturalandırılır · istediğiniz zaman iptal edin"
     },
     "web.subscription.summary.billed_monthly": {
+        "ca": "Facturació mensual · cancel·la quan vulguis",
         "en": "Billed monthly · cancel anytime",
         "cs-CZ": "Účtováno měsíčně · zrušení kdykoli",
         "de": "Monatliche Abrechnung · jederzeit kündbar",
@@ -8469,6 +8892,7 @@
         "tr": "Aylık faturalandırılır · istediğiniz zaman iptal edin"
     },
     "web.subscription.action.pay_amount": {
+        "ca": "Paga {{ price }}",
         "en": "Pay {{ price }}",
         "cs-CZ": "Zaplatit {{ price }}",
         "de": "{{ price }} bezahlen",
@@ -8489,6 +8913,7 @@
         "tr": "{{ price }} öde"
     },
     "web.subscription.action.gift_amount": {
+        "ca": "Regala per {{ price }}",
         "en": "Gift for {{ price }}",
         "cs-CZ": "Darovat za {{ price }}",
         "de": "Für {{ price }} verschenken",
@@ -8509,6 +8934,7 @@
         "tr": "{{ price }} karşılığında hediye et"
     },
     "web.button.continue_to_payment": {
+        "ca": "Continua cap al pagament",
         "en": "Continue to payment",
         "cs-CZ": "Pokračovat k platbě",
         "de": "Weiter zur Zahlung",
@@ -8529,6 +8955,7 @@
         "tr": "Ödemeye devam et"
     },
     "web.button.change": {
+        "ca": "Canvia",
         "en": "Change",
         "cs-CZ": "Změnit",
         "de": "Ändern",
@@ -8549,6 +8976,7 @@
         "tr": "Değiştir"
     },
     "web.button.remove": {
+        "ca": "Elimina",
         "en": "Remove",
         "cs-CZ": "Odstranit",
         "de": "Entfernen",
@@ -8569,6 +8997,7 @@
         "tr": "Kaldır"
     },
     "web.subscription.action.loading": {
+        "ca": "S'està carregant",
         "en": "Loading",
         "cs-CZ": "Načítání",
         "de": "Wird geladen",
@@ -8589,6 +9018,7 @@
         "tr": "Yükleniyor"
     },
     "web.message.logged_in": {
+        "ca": "Has iniciat la sessió",
         "cs-CZ": "Přihlášení proběhlo úspěšně",
         "de": "Sie sind angemeldet",
         "en": "You're logged in",
@@ -8609,6 +9039,7 @@
         "ja-JP": "ログインしました"
     },
     "web.button.dismiss_notification": {
+        "ca": "Tanca la notificació",
         "cs-CZ": "Zavřít oznámení",
         "de": "Benachrichtigung schließen",
         "en": "Dismiss notification",
@@ -8629,6 +9060,7 @@
         "ja-JP": "通知を閉じる"
     },
     "web.button.toggle_navigation_menu": {
+        "ca": "Mostra o amaga el menú de navegació",
         "cs-CZ": "Přepnout navigační menu",
         "de": "Navigationsmenü umschalten",
         "en": "Toggle navigation menu",
@@ -8649,6 +9081,7 @@
         "ja-JP": "ナビゲーションメニューを切り替える"
     },
     "web.navigation.more_posts": {
+        "ca": "Més publicacions",
         "cs-CZ": "Další příspěvky",
         "de": "Weitere Beiträge",
         "en": "More posts",
@@ -8669,6 +9102,7 @@
         "ja-JP": "その他の記事"
     },
     "web.button.read_article": {
+        "ca": "Llegeix l'article",
         "cs-CZ": "Přečíst článek",
         "de": "Artikel lesen",
         "en": "Read article",
@@ -8689,6 +9123,7 @@
         "ja-JP": "記事を読む"
     },
     "web.subscription.label.signed_in_as": {
+        "ca": "Sessió iniciada com a",
         "cs-CZ": "Přihlášen(a) jako",
         "de": "Angemeldet als",
         "en": "Signed in as",
@@ -8709,6 +9144,7 @@
         "ja-JP": "ログイン中のアカウント"
     },
     "web.button.manage_subscription": {
+        "ca": "Gestiona la subscripció",
         "cs-CZ": "Spravovat předplatné",
         "de": "Abonnement verwalten",
         "en": "Manage your subscription",
@@ -8729,6 +9165,7 @@
         "ja-JP": "購読を管理"
     },
     "web.button.log_out": {
+        "ca": "Tanca la sessió",
         "cs-CZ": "Odhlásit se",
         "de": "Ausloggen",
         "en": "Log out",
@@ -8749,6 +9186,7 @@
         "ja-JP": "ログアウト"
     },
     "web.subscription.message.upgrade_to_paid": {
+        "ca": "Ara mateix tens una subscripció a aquest butlletí amb l'adreça <strong>{{ subscriber.email }}</strong>! Pots passar a una subscripció de pagament <a href=\"{{ subscriber.get_upgrade_url }}\">aquí</a>.",
         "cs-CZ": "Tento newsletter odebíráš prostřednictvím e-mailové adresy <strong>{{ subscriber.email }}</strong>! Na placené předplatné můžeš přejít <a href=\"{{ subscriber.get_upgrade_url }}\">zde</a>.",
         "de": "Sie haben diesen Newsletter derzeit mit Ihrer E-Mail-Adresse <strong>{{ subscriber.email }}</strong> abonniert! Sie können <a href=\"{{ subscriber.get_upgrade_url }}\">hier</a> auf ein kostenpflichtiges Abonnement upgraden.",
         "en": "You're currently subscribed to this newsletter through your email address, <strong>{{ subscriber.email }}</strong>! You can upgrade to a paid subscription <a href=\"{{ subscriber.get_upgrade_url }}\">here</a>.",
@@ -8769,6 +9207,7 @@
         "ja-JP": "現在、メールアドレス <strong>{{ subscriber.email }}</strong> でこのニュースレターを購読しています。有料購読へのアップグレードは<a href=\"{{ subscriber.get_upgrade_url }}\">こちら</a>から行えます。"
     },
     "web.subscription.title.subscribe_to": {
+        "ca": "Subscriu-te a {{ name }}",
         "cs-CZ": "Odebírat {{ name }}",
         "de": "{{ name }} abonnieren",
         "en": "Subscribe to {{ name }}",
@@ -8789,6 +9228,7 @@
         "ja-JP": "{{ name }} を購読する"
     },
     "web.survey.message.subscribe_to_respond": {
+        "ca": "Subscriu-t'hi per enviar la teva resposta:",
         "cs-CZ": "Pro odeslání odpovědi se přihlas k odběru:",
         "de": "Abonnieren Sie, um Ihre Antwort zu senden:",
         "en": "Subscribe to submit your response:",
@@ -8809,6 +9249,7 @@
         "ja-JP": "回答を送信するには購読してください："
     },
     "web.survey.action.submitting": {
+        "ca": "S'està enviant...",
         "cs-CZ": "Odesílání...",
         "de": "Wird gesendet...",
         "en": "Submitting...",
@@ -8829,6 +9270,7 @@
         "ja-JP": "送信中..."
     },
     "web.button.try_again": {
+        "ca": "Torna-ho a provar",
         "cs-CZ": "Zkusit znovu",
         "de": "Erneut versuchen",
         "en": "Try again",
@@ -8849,6 +9291,7 @@
         "ja-JP": "もう一度試す"
     },
     "web.form.placeholder.email_example": {
+        "ca": "tu@example.com",
         "cs-CZ": "ty@priklad.cz",
         "de": "sie@beispiel.de",
         "en": "you@example.com",
@@ -8869,6 +9312,7 @@
         "ja-JP": "you@example.com"
     },
     "web.form.placeholder.recipient_email_example": {
+        "ca": "destinatari@example.com",
         "cs-CZ": "prijemce@priklad.cz",
         "de": "empfaenger@beispiel.de",
         "en": "recipient@example.com",
@@ -8889,6 +9333,7 @@
         "ja-JP": "recipient@example.com"
     },
     "web.payment.error.check_card_details": {
+        "ca": "El pagament ha fallat. Revisa les dades de la targeta.",
         "cs-CZ": "Platba se nezdařila. Zkontroluj prosím údaje o kartě.",
         "de": "Zahlung fehlgeschlagen. Bitte überprüfen Sie Ihre Kartendaten.",
         "en": "Payment failed. Please check your card details.",
@@ -8909,6 +9354,7 @@
         "ja-JP": "決済に失敗しました。カード情報をご確認ください。"
     },
     "web.subscription.error.already_premium": {
+        "ca": "Ja tens una subscripció de pagament a aquest butlletí. Busca al correu l'enllaç per gestionar-la.",
         "cs-CZ": "Tento newsletter už máš předplacený. Odkaz pro správu předplatného najdeš ve svém e-mailu.",
         "de": "Sie haben bereits ein kostenpflichtiges Abonnement für diesen Newsletter. Den Link zur Verwaltung Ihres Abonnements finden Sie in Ihren E-Mails.",
         "en": "You already have a paid subscription to this newsletter. Please check your email for your subscription-management link.",
@@ -8929,6 +9375,7 @@
         "ja-JP": "このニュースレターの有料購読はすでに登録済みです。購読管理用のリンクはメールをご確認ください。"
     },
     "web.subscription.error.currency_mismatch": {
+        "ca": "Els teus pagaments anteriors a aquest butlletí es van fer en una altra moneda. Selecciona-la i torna-ho a provar.",
         "cs-CZ": "Tvé předchozí platby tomuto newsletteru byly v jiné měně. Vyber prosím tuto měnu a zkus to znovu.",
         "de": "Ihre bisherigen Zahlungen an diesen Newsletter erfolgten in einer anderen Währung. Bitte wählen Sie diese Währung aus und versuchen Sie es erneut.",
         "en": "Your previous payments to this newsletter used a different currency. Please select that currency and try again.",
@@ -8949,6 +9396,7 @@
         "ja-JP": "このニュースレターへの過去のお支払いは別の通貨で行われています。その通貨を選択して、もう一度お試しください。"
     },
     "web.subscription.error.email_required": {
+        "ca": "L'adreça electrònica és obligatòria.",
         "cs-CZ": "E-mailová adresa je povinná.",
         "de": "E-Mail-Adresse ist erforderlich.",
         "en": "Email address is required.",
@@ -8969,6 +9417,7 @@
         "ja-JP": "メールアドレスは必須です。"
     },
     "web.subscription.error.invalid_captcha_token": {
+        "ca": "El testimoni CAPTCHA no és vàlid.",
         "cs-CZ": "Neplatný token CAPTCHA.",
         "de": "Ungültiges CAPTCHA-Token.",
         "en": "Invalid CAPTCHA token.",
@@ -8989,6 +9438,7 @@
         "ja-JP": "CAPTCHAトークンが無効です。"
     },
     "web.subscription.error.not_accepting_subscribers": {
+        "ca": "Ara mateix aquest butlletí no accepta subscriptors nous.",
         "cs-CZ": "Tento newsletter momentálně nepřijímá nové odběratele.",
         "de": "Dieser Newsletter nimmt derzeit keine neuen Abonnenten auf.",
         "en": "This newsletter is not currently accepting new subscribers.",
@@ -9009,6 +9459,7 @@
         "ja-JP": "このニュースレターは現在、新しい購読者を受け付けていません。"
     },
     "web.subscription.error.promo_code_invalid": {
+        "ca": "Aquest codi promocional no és vàlid. Revisa'l i torna-ho a provar.",
         "cs-CZ": "Tento promo kód není platný. Zkontroluj ho prosím a zkus to znovu.",
         "de": "Dieser Promo-Code ist ungültig. Bitte überprüfen Sie ihn und versuchen Sie es erneut.",
         "en": "That promo code isn't valid. Please check it and try again.",
@@ -9029,6 +9480,7 @@
         "ja-JP": "そのプロモーションコードは無効です。ご確認のうえ、もう一度お試しください。"
     },
     "web.subscription.error.subscriber_suppressed": {
+        "ca": "Aquesta adreça electrònica no es pot tornar a subscriure a aquest butlletí. Si creus que és un error, contacta amb l'autor del butlletí.",
         "cs-CZ": "Tento e-mail nelze k odběru tohoto newsletteru znovu přihlásit. Pokud si myslíš, že jde o omyl, kontaktuj prosím autora newsletteru.",
         "de": "Diese E-Mail-Adresse kann nicht erneut für diesen Newsletter angemeldet werden. Wenn Sie glauben, dass es sich um einen Fehler handelt, wenden Sie sich bitte an den Autor des Newsletters.",
         "en": "This email address can't be resubscribed to this newsletter. If you think this is a mistake, please contact the newsletter author.",
@@ -9049,6 +9501,7 @@
         "ja-JP": "このメールアドレスでは、このニュースレターを再購読できません。誤りだと思われる場合は、ニュースレターの作成者にお問い合わせください。"
     },
     "web.navigation.archive_page": {
+        "ca": "Arxiu (pàgina {page})",
         "cs-CZ": "Archiv (strana {page})",
         "de": "Archiv (Seite {page})",
         "en": "Archive (Page {page})",
@@ -9069,6 +9522,7 @@
         "tr": "Arşiv (Sayfa {page})"
     },
     "web.navigation.rss_feed_for": {
+        "ca": "Canal RSS de {title}",
         "cs-CZ": "RSS kanál pro {title}",
         "de": "RSS-Feed für {title}",
         "en": "RSS Feed for {title}",
@@ -9089,6 +9543,7 @@
         "tr": "{title} RSS akışı"
     },
     "web.subscription.message.archive_auth_post_gated": {
+        "ca": "Aquesta publicació només està disponible per a subscriptors. Introdueix la teva adreça electrònica i t'enviarem un enllaç d'inici de sessió.",
         "cs-CZ": "Tento příspěvek je dostupný jen odběratelům. Zadejte svou e-mailovou adresu a my vám pošleme přihlašovací odkaz.",
         "de": "Dieser Beitrag ist nur für Abonnenten verfügbar. Geben Sie Ihre E-Mail-Adresse ein, und wir senden Ihnen einen Anmeldelink.",
         "en": "This post is only available to subscribers. Enter your email address and we'll send you a sign-in link.",
@@ -9109,6 +9564,7 @@
         "tr": "Bu gönderi yalnızca abonelere açıktır. E-posta adresinizi girin, size bir giriş bağlantısı gönderelim."
     },
     "web.subscription.message.archive_auth_archive_gated": {
+        "ca": "L'arxiu d'aquest butlletí només està disponible per a subscriptors. Introdueix la teva adreça electrònica i t'enviarem un enllaç d'inici de sessió.",
         "cs-CZ": "Archiv tohoto newsletteru je dostupný jen odběratelům. Zadejte svou e-mailovou adresu a my vám pošleme přihlašovací odkaz.",
         "de": "Das Archiv dieses Newsletters ist nur für Abonnenten verfügbar. Geben Sie Ihre E-Mail-Adresse ein, und wir senden Ihnen einen Anmeldelink.",
         "en": "This newsletter's archive is only available to subscribers. Enter your email address and we'll send you a sign-in link.",
@@ -9129,6 +9585,7 @@
         "tr": "Bu bültenin arşivi yalnızca abonelere açıktır. E-posta adresinizi girin, size bir giriş bağlantısı gönderelim."
     },
     "web.subscription.price.per_email": {
+        "ca": "{{ amount }}/correu",
         "cs-CZ": "{{ amount }}/e-mail",
         "de": "{{ amount }}/E-Mail",
         "en": "{{ amount }}/email",
@@ -9149,6 +9606,7 @@
         "tr": "{{ amount }}/e-posta"
     },
     "web.subscription.price.per_week": {
+        "ca": "{{ amount }}/setmana",
         "cs-CZ": "{{ amount }}/týden",
         "de": "{{ amount }}/Woche",
         "en": "{{ amount }}/week",
@@ -9169,6 +9627,7 @@
         "tr": "{{ amount }}/hafta"
     },
     "web.footnote.label": {
+        "ca": "Nota al peu {{ number }}",
         "cs-CZ": "Poznámka pod čarou {{ number }}",
         "de": "Fußnote {{ number }}",
         "en": "Footnote {{ number }}",
